@@ -29,7 +29,7 @@
 10. **출처:** 본문 사실마다 `[n]` 각주로 연결한다
 
 ### 작성 규칙
-- **출처:** 모든 사실 문장에 `[n]` 각주를 달았다. 출처를 찾지 못했거나 출처끼리 엇갈리는 내용은 **(확인 필요)** 로 표시했다
+- **출처:** 사실 문장에는 `[n]` 각주를 다는 것을 원칙으로 했다. 출처를 찾지 못했거나 출처끼리 엇갈리는 내용은 **(확인 필요)** 로 표시했다
 - **기획 의견:** 4축 평가, 게임 아이디어, 팔레트 HEX, 스프라이트 구성은 리서치 사실이 아닌 기획 의견이라 *(기획 의견)* 으로 구분했다
 - **경고 문구:** 식용/독성을 언급하는 모든 파일 상단에 경고 문구를 넣었다
 - **묶음 이름:** 동충하초와 트러플은 여러 종을 묶는 이름이다. 대표종을 정하고, 사실마다 어느 종 이야기인지 적었다
@@ -81,7 +81,7 @@
 
 ### 후보 출처
 - [c1] Lingzhi (mushroom) — Wikipedia — https://en.wikipedia.org/wiki/Lingzhi_%28mushroom%29
-- [c2] 붉은사슴뿔버섯 농촌진흥청 경고 기사 — 시대일보 — https://www.sidae.com/article/2015050707288055016
+- [c2] 붉은사슴뿔버섯 농촌진흥청 경고 기사 — 시대신문 — https://www.sidae.com/article/2015050707288055016
 - [c3] Trichoderma cornu-damae — Wikipedia — https://en.wikipedia.org/wiki/Trichoderma_cornu-damae
 - [c4] Pleurotus ostreatus — Wikipedia — https://en.wikipedia.org/wiki/Pleurotus_ostreatus
 - [c5] Armillaria ostoyae — Wikipedia — https://en.wikipedia.org/wiki/Armillaria_ostoyae

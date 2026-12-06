@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>버섯 도감</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&family=IBM+Plex+Sans+KR:wght@400;600&family=Silkscreen&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday hobby reference with a game soul
+   IDEA the in-game field guide screen: specimen slots on a forest floor, open one to read its page
+   PICTURE the 10 hand-placed 16x16 sprites, large, as the selectable grid; the open entry shows its sprite huge
+   COLOUR lichen ground, deep moss field, fly-agaric red accent; night = same forest after dark
+   TYPE Do Hyeon display + IBM Plex Sans KR text, Silkscreen for numbers
+   LAYOUT title band, 5x2 sprite grid full width (2 cols on phone), entry below: sprite left sticky, text right */
+:root{color-scheme:light dark;--bg:light-dark(#eef2e6,#0e1511);--ink:light-dark(#17211a,#e3ece0);--soft:light-dark(#4a5a4e,#a9b8ab);--moss:light-dark(#2f5d3a,#7fbf8a);--field:#1d3325;--slot:#24402e;--slot2:#2c4d37;--red:light-dark(#c62828,#ff6b5b);--card:light-dark(#ffffff,#16211a);--line:light-dark(#cfd8c8,#2a3a2f);--warn:light-dark(#fff4d6,#2b2612);--warnline:light-dark(#d9a400,#8a6d10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{background:var(--field);color:#eaf3e4;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(24px,4vw,44px))}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 32px;margin-bottom:22px}
+h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02em;margin:0}
+.sub{margin:6px 0 0;color:#b9cdb8;max-width:52ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:600 14px "IBM Plex Sans KR",sans-serif;color:#dfeedd;background:transparent;border:2px solid #4f7a5c;padding:6px 12px;min-height:40px;cursor:pointer}
+.chip[aria-pressed=true]{background:#eaf3e4;color:var(--field);border-color:#eaf3e4}
+.chip:focus-visible,.slot:focus-visible,.var button:focus-visible{outline:3px solid #ffcf4a;outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.slot{all:unset;box-sizing:border-box;cursor:pointer;background:var(--slot);border:3px solid var(--slot2);padding:10px 10px 12px;display:grid;gap:6px;color:#eaf3e4;transition:transform .12s}
+.slot:hover{transform:translateY(-2px);border-color:#4f7a5c}
+.slot[aria-current=true]{border-color:#ffcf4a;background:#2b4a35}
+.slot.dim{opacity:.28}
+.slot canvas{width:100%;aspect-ratio:1;image-rendering:pixelated;background:repeating-conic-gradient(#20392a 0 25%,#24402e 0 50%) 0 0/12.5% 12.5%}
+.no{font:12px "Silkscreen",monospace;color:#9fbf9f}
+.nm{font:400 20px/1.1 "Do Hyeon",sans-serif}
+.sci{font-size:13px;font-style:italic;color:#b9cdb8;line-height:1.3}
+.entry{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.side{position:sticky;top:16px;display:grid;gap:12px}
+.big{background:var(--field);border:4px solid var(--slot2);padding:16px}
+.big canvas{width:100%;aspect-ratio:1;image-rendering:pixelated;display:block}
+.var{display:flex;gap:8px;flex-wrap:wrap}
+.var button{font:600 14px "IBM Plex Sans KR",sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:6px 12px;min-height:40px;cursor:pointer}
+.var button[aria-pressed=true]{border-color:var(--moss);color:var(--moss)}
+.pal{display:flex;gap:6px;flex-wrap:wrap}
+.pal span{width:28px;height:28px;border:2px solid var(--line)}
+.nav{display:flex;justify-content:space-between;gap:8px}
+.nav button{font:600 14px "IBM Plex Sans KR",sans-serif;background:none;border:2px solid var(--line);color:var(--ink);padding:6px 12px;min-height:40px;cursor:pointer}
+.md h1{font:400 clamp(32px,4vw,44px)/1.1 "Do Hyeon",sans-serif;margin:0 0 16px;letter-spacing:-.01em}
+.md h2{font:400 26px/1.2 "Do Hyeon",sans-serif;margin:36px 0 10px;color:var(--moss)}
+.md h3{font:400 21px/1.2 "Do Hyeon",sans-serif;margin:26px 0 8px}
+.md p,.md li{max-width:72ch}
+.md ul,.md ol{padding-left:1.2em}
+.md li{margin:4px 0}
+.md blockquote{margin:14px 0;padding:10px 16px;background:var(--warn);border-left:4px solid var(--warnline)}
+.md blockquote p{margin:6px 0}
+.md a{color:var(--moss);overflow-wrap:anywhere}
+.md code{font-size:.9em;background:color-mix(in srgb,var(--moss) 12%,transparent);padding:1px 4px}
+.md strong{font-weight:600}
+.scroll{overflow-x:auto;margin:12px 0}
+.md table{border-collapse:collapse;width:100%;font-size:15px}
+.md th,.md td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.md th{font-weight:600;border-bottom:2px solid var(--ink)}
+.about{border-top:6px solid var(--field)}
+.about .md{max-width:980px}
+.foot{color:var(--soft);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.slot{padding:6px}.sci{display:none}.nm{font-size:16px}.entry{grid-template-columns:minmax(0,1fr)}.side{position:static;grid-template-columns:minmax(0,200px) minmax(0,1fr);align-items:start}}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.slot{padding:8px}.sci{display:block}.side{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.md table{font-size:13px}.md th,.md td{padding:6px 4px}}
+@media(prefers-reduced-motion:reduce){.slot{transition:none}}
+</style>
+
+<header class="band top">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h1>버섯 도감 v0.1</h1>
+        <p class="sub">픽셀 아트 게임 기획용 리서치. 첫 10종을 16x16 스프라이트로 보고, 칸을 눌러 항목을 읽는다.</p>
+      </div>
+      <div class="chips" role="group" aria-label="생태 역할로 걸러보기">
+        <button class="chip" data-f="all" aria-pressed="true">전체</button>
+        <button class="chip" data-f="균근" aria-pressed="false">균근</button>
+        <button class="chip" data-f="부생" aria-pressed="false">부생</button>
+        <button class="chip" data-f="기생" aria-pressed="false">기생</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap entry">
+    <aside class="side">
+      <div class="big"><canvas id="big" width="16" height="16" aria-label="선택한 버섯 스프라이트"></canvas></div>
+      <div>
+        <div class="var" id="var"></div>
+        <p class="foot" style="margin:10px 0 6px">스프라이트 팔레트</p>
+        <div class="pal" id="pal"></div>
+        <div class="nav" style="margin-top:14px"><button id="prev">← 이전</button><button id="next">다음 →</button></div>
+      </div>
+    </aside>
+    <article class="md" id="md"></article>
+  </div>
+</main>
+
+<section class="band about">
+  <div class="wrap md" id="about"></div>
+  <p class="wrap foot">스프라이트와 팔레트는 기획용 시안이다. 식용/독성 정보는 모두 참고용이며 섭취 판단에 쓰지 않는다.</p>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<script>
+(async()=>{
+const FILES=['01-amanita-muscaria','02-lentinula-edodes','03-tricholoma-matsutake','04-flammulina-filiformis','05-omphalotus-japonicus','06-phallus-indusiatus','07-coprinus-comatus','08-cordyceps','09-hericium-erinaceus','10-tuber'];
+const get=async p=>{const r=await fetch(p);if(!r.ok)throw new Error(p+' '+r.status);return r.text()};
+const DATA={species:{}};
+try{
+  const [readme,...sp]=await Promise.all(['README.md',...FILES.map(f=>f+'.md')].map(get));
+  FILES.forEach((f,i)=>DATA.species[f.slice(0,2)]=sp[i]);
+  DATA.about=readme.replace(/^# .*$/m,'# 도감 소개').replace(/^## 템플릿[\s\S]*?^### 작성 규칙/m,'## 작성 규칙').replace(/^## 첫 10종[\s\S]*?^### (생태 역할 분포)/m,'## $1');
+}catch(e){document.getElementById('md').textContent='도감 파일을 불러오지 못했다: '+e.message;return}
+const S={
+'01':{role:'균근',v:[{l:'기본',p:{R:'#d62828',r:'#8e1b1b',W:'#f4f1e8',w:'#cfc6b0'},m:[
+'.....RRRRRR.....','...RRWRRRRWRR...','..RRRRRRWRRRRR..','.RWRRRRRRRRRWRR.','.RRRRWRRRRRRRRR.','RRWRRRRRRWRRRRWR','rrrrrrrrrrrrrrrr','......WWww......','.....wWWWWw.....','......WWww......','......WWww......','.....WWWwww.....','....WWWWwwww....','.....wwwwww.....']}]},
+'02':{role:'부생',v:[{l:'기본',p:{B:'#7a4a2a',b:'#a86f45',c:'#ede3cf',L:'#5b4a3a',l:'#3e3228'},m:[
+'....bBBBBb......','..bBBcBBBBBb....','..BBBBBBcBBB....','..cccccccccc.bb.','.....LL....bBBBb','.....LL....ccccc','LLLLLLLLLLLLLLLL','LlllLLlllLLLllLL','LLLLLLLLLLLLLLLL','LllLLLLlllLLllLL','LLLLLLLLLLLLLLLL']}]},
+'03':{role:'균근',v:[{l:'기본',p:{B:'#8a5a3b',b:'#5e3a24',W:'#f2eadb',w:'#d6cab2',G:'#7a6a3a',g:'#5a4e2a'},m:[
+'.....bBBBBb.....','...BBbBBBbBBB...','..BBBBBbBBBBbB..','..bBBbBBBBbBBB..','...WWWWWWWWWW...','.....WWWWWw.....','.....WWWWWw.....','.....WWWWWw.....','.....WWWWWw.....','....WWWWWWww....','..G.GG.GG.G.GG..','GgGGgGGgGGgGgGGg']}]},
+'04':{role:'부생',v:[{l:'야생형',p:{O:'#c8792a',o:'#e8a85a',Y:'#e9d9a0',D:'#3b2418',L:'#5b4a3a'},m:[
+'..oOO.....oOO...','.OOOOO...OOOOO..','..YY......YY....','...Y..oOO.Y.....','...Y.OOOOOY.....','...YY..Y..Y.....','....Y..Y.YY.....','....DY.YY.D.....','....DDYYYDD.....','.....DDDDD......','LLLLLLLLLLLLLLLL']},
+{l:'재배형',p:{W:'#f7f3e8',s:'#e9e3d2',k:'#d9d2c0',G:'#6b8a9a'},m:[
+'.W..W.W..W.W..W.','.s..s.s..s.s..s.','..s.s.s..s.s.s..','..s.s.s..s.s.s..','..s..s.s.s.s.s..','...s.s.s.s.s.s..','...s.s.s.s.s....','....s.s.s.s.s...','....ssssssssss..','.....kkkkkkkk...','....GGGGGGGGGG..','....GGGGGGGGGG..','....GGGGGGGGGG..']}]},
+'05':{role:'부생',v:[{l:'낮',p:{L:'#5b4a3a',l:'#3e3228',B:'#9a6b3f',b:'#c08a55',g:'#ede6d6'},m:[
+'LLLl............','LLLlbBBBb.......','LLLlBBBBBBb.....','LLLlggggggg.....','LLLl............','LLLlbBBBBb......','LLLlBBBBBBBb....','LLLlgggggggg....','LLLl............','LLLlbBBb........','LLLlggggg.......','LLLl............','LLLl............']},
+{l:'밤',p:{L:'#1c1a20',l:'#121016',B:'#2a2630',b:'#353040',g:'#b8f5c8'},m:null}]},
+'06':{role:'부생',v:[{l:'기본',p:{H:'#4b5a2a',W:'#f6f2e6',n:'#e6e0cc',E:'#e6d9c0'},m:[
+'......HHHH......','.....HHHHHH.....','.....HHHHHH.....','....nWHHHHWn....','....n.nWWn.n....','...n.n.WW.n.n...','...nn.nWWn.nn...','..n.n.nWWn.n.n..','..nn.n.WW.n.nn..','..n.n.nWWn.n.n..','.n.n.n.WW.n.n.n.','.nn.n.nWWn.n.nn.','.......WW.......','.....EEWWEE.....','....EEEEEEEE....']},
+{l:'노랑 변이',p:{H:'#4b5a2a',W:'#f6f2e6',n:'#f2c230',E:'#e6d9c0'},m:null}]},
+'07':{role:'부생',v:[{l:'흰 원통',p:{W:'#f4f0e6',b:'#b89a7a',p:'#e2b4b0',K:'#141018',s:'#e9e3d2'},m:[
+'......WWWW......','.....WbWWWW.....','.....WWWWbW.....','.....WbWWWW.....','.....WWWbWW.....','.....WWWWWW.....','.....WbWWWW.....','.....WWWWbW.....','.....pWWWWp.....','.....pWWWWp.....','.......ss.......','.......ss.......','.......ss.......','......ssss......']},
+{l:'녹는 중',p:{W:'#f4f0e6',b:'#b89a7a',p:'#e2b4b0',K:'#141018',s:'#e9e3d2'},m:[
+'................','................','......WWWW......','.....WbWWWW.....','.....WWWWbW.....','.....pWbWWp.....','.....KpWWpK.....','.....KKppKK.....','.....K.KK.K.....','.......ss.......','.....K.ss.......','.......ss..K....','.......ss.......','...KKKssssKKK...']}]},
+'08':{role:'기생',v:[{l:'기본',p:{O:'#f07a1a',o:'#c4500f',P:'#8a6a3e',p:'#6a4e2a',G:'#4a3a28',g:'#3a2c1e'},m:[
+'.......oo.......','......oOOo......','......OOOO......','......OOOO......','.......OO.......','.......OO....oo.','.......OO...oOO.','.......OO....O..','.......OO...OO..','GGGGGGGOOGGGOGGG','GgGGGgPPPPPgGGgG','GGgGPPpPPpPPGgGG','GgGGGPPPPPPGGGgG','GGGgGGGGGGGGgGGG']}]},
+'09':{role:'부생',v:[{l:'흰색',p:{L:'#5a4636',l:'#3e3228',W:'#f5f1e6',s:'#d8cfbc'},m:[
+'LLl.............','LLl..WWWWWW.....','LLlWWWWWWWWWW...','LLlWWWWWWWWWWW..','LLlWWWWWWWWWWW..','LLlWsWsWsWsWsW..','LLl.s.sWs.sWs...','LLl.s.s.s.s.s...','LLl...s...s.....','LLl.............','LLl.............']},
+{l:'분홍 변이',p:{L:'#5a4636',l:'#3e3228',W:'#f2c9c4',s:'#d9a8a2'},m:null}]},
+'10':{role:'균근',v:[{l:'땅속',p:{y:'#9cbf5a',g:'#6d9a3a',G:'#5d8a3a',B:'#9c8463',S:'#6b5238',K:'#2a211c',k:'#4a3b30'},m:[
+'y..y.......y..y.','gyg.y......ygy.g','GGGGBBBBBBBGGGGG','SSSSSSSSSSSSSSSS','SSSSSSKKKKSSSSSS','SSSSSKKkKKKSSSSS','SSSSKKKKKkKKSSSS','SSSSKkKKKKKKSSSS','SSSSKKKKkKKKSSSS','SSSSSKKKKKKSSSSS','SSSSSSSKKKSSSSSS','SSSSSSSSSSSSSSSS']},
+{l:'단면',p:{y:'#9cbf5a',g:'#6d9a3a',G:'#5d8a3a',B:'#9c8463',S:'#6b5238',K:'#2a211c',k:'#e6dccb'},m:[
+'................','................','................','.....KKKKKK.....','....KKkKKkKK....','...KKkkKkKkKK...','...KkKKkKKkKK...','...KKkKkkKkKK...','...KkKKkKKKkK...','....KKkKkKKK....','.....KKKKKK.....','................']}]}
+};
+for(const k in S){let last;for(const v of S[k].v){v.m=v.m||last;last=v.m}}
+const ids=FILES.map(f=>f.slice(0,2));
+const draw=(c,v)=>{const x=c.getContext('2d');x.clearRect(0,0,16,16);const off=16-v.m.length;v.m.forEach((row,y)=>[...row].forEach((ch,i)=>{const col=v.p[ch];if(col){x.fillStyle=col;x.fillRect(i,y+off,1,1)}}))};
+const md=s=>marked.parse(s);
+const wrapTables=el=>el.querySelectorAll('table').forEach(t=>{const d=document.createElement('div');d.className='scroll';t.before(d);d.append(t)});
+const name=k=>{const h=DATA.species[k].split('\n')[0];return h.replace(/^#\s*\d+\.\s*/,'')};
+const grid=document.getElementById('grid');
+grid.innerHTML=ids.map(k=>{const n=name(k);const ko=n.replace(/\s*\(.*$/,'');const sci=(n.match(/\((.*)\)/)||[])[1]||'';return `<button class="slot" data-k="${k}"><canvas width="16" height="16"></canvas><span class="no">No.${k}</span><span class="nm">${ko}</span><span class="sci">${sci.replace(/\*/g,'')}</span></button>`}).join('');
+grid.querySelectorAll('.slot').forEach(b=>{draw(b.querySelector('canvas'),S[b.dataset.k].v[0]);b.onclick=()=>{location.hash='m'+b.dataset.k;document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
+let cur='01',vi=0;
+const big=document.getElementById('big'),varEl=document.getElementById('var'),pal=document.getElementById('pal');
+const showVar=()=>{const v=S[cur].v[vi];draw(big,v);pal.innerHTML=Object.values(v.p).map(c=>`<span style="background:${c}" title="${c}"></span>`).join('');varEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===vi))};
+const open=k=>{if(!S[k])k='01';cur=k;vi=0;
+  const el=document.getElementById('md');el.innerHTML=md(DATA.species[k]);wrapTables(el);
+  el.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
+  const vs=S[k].v;varEl.innerHTML=vs.length>1?vs.map((v,i)=>`<button data-i="${i}">${v.l}</button>`).join(''):'';
+  varEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{vi=+b.dataset.i;showVar()});
+  big.setAttribute('aria-label',name(k)+' 스프라이트');
+  grid.querySelectorAll('.slot').forEach(b=>b.setAttribute('aria-current',b.dataset.k===k));showVar()};
+const route=()=>{const m=location.hash.match(/^#m(\d\d)$/);open(m?m[1]:'01')};
+addEventListener('hashchange',route);route();
+const step=d=>{const i=(ids.indexOf(cur)+d+ids.length)%ids.length;location.hash='m'+ids[i]};
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&S[b.dataset.k].role!==f))});
+const ab=document.getElementById('about');ab.innerHTML=md(DATA.about);wrapTables(ab);
+ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{a.target='_blank';a.rel='noopener'}});
+})();
+</script>
+</html>

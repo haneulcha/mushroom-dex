@@ -62,6 +62,18 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
 .md table{border-collapse:collapse;width:100%;font-size:15px}
 .md th,.md td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 .md th{font-weight:600;border-bottom:2px solid var(--ink)}
+.tabs{display:flex;gap:0;border-bottom:2px solid var(--ink);margin-bottom:20px}
+.tabs button,.tabs a{font:600 15px "IBM Plex Sans KR",sans-serif;background:none;border:0;color:var(--soft);padding:8px 16px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.tabs a{margin-left:auto}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.tabs button:focus-visible,.tabs a:focus-visible{outline:3px solid #ffcf4a;outline-offset:-3px}
+.old{background:var(--warn);border-left:4px solid var(--warnline);padding:10px 16px;margin:0 0 16px}
+.old a,.revs a{color:var(--moss)}
+.revs{list-style:none;padding:0;margin:0}
+.revs li{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content max-content;gap:6px 16px;padding:10px 0;border-bottom:1px solid var(--line);max-width:none;align-items:baseline}
+.revs time{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
+.revs a{white-space:nowrap;font-size:14px}
+@media(max-width:600px){.revs li{grid-template-columns:max-content minmax(0,1fr)}.revs span{grid-column:1/-1;grid-row:2}}
 .about{border-top:6px solid var(--field)}
 .about .md{max-width:980px}
 .foot{color:var(--soft);font-size:14px}
@@ -99,9 +111,18 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
         <div class="nav" style="margin-top:14px"><button id="prev">← 이전</button><button id="next">다음 →</button></div>
       </div>
     </aside>
-    <article class="md" id="md"></article>
+    <div>
+      <nav class="tabs" aria-label="문서 도구"><button id="tRead" aria-pressed="true">문서</button><button id="tHist" aria-pressed="false">역사</button><a id="tEdit" target="_blank" rel="noopener">편집 ↗</a></nav>
+      <p class="old" id="old" hidden></p>
+      <article class="md" id="md"></article>
+      <div id="hist" hidden></div>
+    </div>
   </div>
 </main>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap md"><h2>최근 바뀜</h2><div id="recent">불러오는 중…</div></div>
+</section>
 
 <section class="band about">
   <div class="wrap md" id="about"></div>
@@ -111,6 +132,7 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
 <script>
 (async()=>{
+const REPO='haneulcha/mushroom-dex';
 const FILES=['01-amanita-muscaria','02-lentinula-edodes','03-tricholoma-matsutake','04-flammulina-filiformis','05-omphalotus-japonicus','06-phallus-indusiatus','07-coprinus-comatus','08-cordyceps','09-hericium-erinaceus','10-tuber'];
 const get=async p=>{const r=await fetch(p);if(!r.ok)throw new Error(p+' '+r.status);return r.text()};
 const DATA={species:{}};
@@ -162,20 +184,40 @@ grid.querySelectorAll('.slot').forEach(b=>{draw(b.querySelector('canvas'),S[b.da
 let cur='01',vi=0;
 const big=document.getElementById('big'),varEl=document.getElementById('var'),pal=document.getElementById('pal');
 const showVar=()=>{const v=S[cur].v[vi];draw(big,v);pal.innerHTML=Object.values(v.p).map(c=>`<span style="background:${c}" title="${c}"></span>`).join('');varEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===vi))};
-const open=k=>{if(!S[k])k='01';cur=k;vi=0;
-  const el=document.getElementById('md');el.innerHTML=md(DATA.species[k]);wrapTables(el);
+const $=id=>document.getElementById(id);
+const fileOf=k=>FILES.find(f=>f.startsWith(k))+'.md';
+const fmt=d=>new Date(d).toLocaleDateString('ko-KR',{year:'numeric',month:'short',day:'numeric'});
+// ponytail: unauthenticated GitHub API, 60 requests/hour per visitor IP; cache or proxy if traffic grows
+const commits=async q=>{const r=await fetch(`https://api.github.com/repos/${REPO}/commits?per_page=30${q}`);if(!r.ok)throw new Error(r.status===403||r.status===429?'GitHub 조회 한도를 넘었다. 잠시 뒤 다시 시도해 달라.':'판 목록을 불러오지 못했다 ('+r.status+')');return r.json()};
+const revList=(el,list,k)=>{el.textContent='';const ul=document.createElement('ul');ul.className='revs';
+  list.forEach(c=>{const li=document.createElement('li'),t=document.createElement('time'),m=document.createElement('span');
+    t.textContent=fmt(c.commit.author.date);m.textContent=c.commit.message.split('\n')[0];li.append(t,m);
+    if(k){const a=document.createElement('a');a.href='#m'+k+'-'+c.sha;a.textContent='이 판 보기';li.append(a)}
+    if(String(c.html_url).startsWith('https://github.com/')){const g=document.createElement('a');g.href=c.html_url;g.target='_blank';g.rel='noopener';g.textContent='바뀐 내용 ↗';li.append(g)}
+    ul.append(li)});el.append(ul)};
+const showTab=async t=>{$('md').hidden=t!=='read';$('hist').hidden=t!=='hist';$('old').hidden=t!=='read'||!rev;$('tRead').setAttribute('aria-pressed',t==='read');$('tHist').setAttribute('aria-pressed',t==='hist');
+  if(t==='hist'){const k=cur;$('hist').textContent='불러오는 중…';try{const l=await commits('&path='+fileOf(k));if(k===cur)revList($('hist'),l,k)}catch(e){$('hist').textContent=e.message}}};
+$('tRead').onclick=()=>showTab('read');$('tHist').onclick=()=>showTab('hist');
+let rev=null;
+const open=async(k,sha)=>{if(!S[k])k='01';let text=DATA.species[k];
+  if(sha){try{text=await get(`https://raw.githubusercontent.com/${REPO}/${sha}/${fileOf(k)}`)}catch(e){sha=null}}
+  cur=k;vi=0;rev=sha||null;
+  const old=$('old');old.textContent='';if(rev){old.append('예전 판('+rev.slice(0,7)+')을 보고 있다. ');const a=document.createElement('a');a.href='#m'+k;a.textContent='최신 판 보기';old.append(a)}
+  $('tEdit').href=`https://github.com/${REPO}/edit/main/${fileOf(k)}`;showTab('read');
+  const el=document.getElementById('md');el.innerHTML=md(text);wrapTables(el);
   el.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
   const vs=S[k].v;varEl.innerHTML=vs.length>1?vs.map((v,i)=>`<button data-i="${i}">${v.l}</button>`).join(''):'';
   varEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{vi=+b.dataset.i;showVar()});
   big.setAttribute('aria-label',name(k)+' 스프라이트');
   grid.querySelectorAll('.slot').forEach(b=>b.setAttribute('aria-current',b.dataset.k===k));showVar()};
-const route=()=>{const m=location.hash.match(/^#m(\d\d)$/);open(m?m[1]:'01')};
+const route=()=>{const m=location.hash.match(/^#m(\d\d)(?:-([0-9a-f]{40}))?$/);open(m?m[1]:'01',m&&m[2])};
 addEventListener('hashchange',route);route();
 const step=d=>{const i=(ids.indexOf(cur)+d+ids.length)%ids.length;location.hash='m'+ids[i]};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&S[b.dataset.k].role!==f))});
 const ab=document.getElementById('about');ab.innerHTML=md(DATA.about);wrapTables(ab);
 ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{a.target='_blank';a.rel='noopener'}});
+commits('').then(l=>revList($('recent'),l)).catch(e=>{$('recent').textContent=e.message});
 })();
 </script>
 </html>

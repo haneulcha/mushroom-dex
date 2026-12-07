@@ -74,6 +74,10 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
 .revs time{font-variant-numeric:tabular-nums;color:var(--soft);white-space:nowrap}
 .revs a{white-space:nowrap;font-size:14px}
 @media(max-width:600px){.revs li{grid-template-columns:max-content minmax(0,1fr)}.revs span{grid-column:1/-1;grid-row:2}}
+.meta{margin:16px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;font-size:14px}
+.meta dt{color:var(--soft);white-space:nowrap}
+.meta dd{margin:0}
+.meta .q{color:var(--red)}
 .about{border-top:6px solid var(--field)}
 .about .md{max-width:980px}
 .foot{color:var(--soft);font-size:14px}
@@ -109,6 +113,7 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
         <p class="foot" style="margin:10px 0 6px">스프라이트 팔레트</p>
         <div class="pal" id="pal"></div>
         <div class="nav" style="margin-top:14px"><button id="prev">← 이전</button><button id="next">다음 →</button></div>
+        <dl class="meta" id="meta" aria-label="게임 데이터"></dl>
       </div>
     </aside>
     <div>
@@ -135,39 +140,41 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
 const REPO='haneulcha/mushroom-dex';
 const FILES=['01-amanita-muscaria','02-lentinula-edodes','03-tricholoma-matsutake','04-flammulina-filiformis','05-omphalotus-japonicus','06-phallus-indusiatus','07-coprinus-comatus','08-cordyceps','09-hericium-erinaceus','10-tuber'];
 const get=async p=>{const r=await fetch(p);if(!r.ok)throw new Error(p+' '+r.status);return r.text()};
-const DATA={species:{}};
+const DATA={species:{}};let META={};
+const L={role:{mycorrhizal:'균근',saprotroph:'부생',insect_parasite:'기생'},substrate:{soil:'흙',dead_wood:'죽은 나무',living_or_dead_wood:'산 나무·죽은 나무',litter:'낙엽층',insect:'곤충',underground:'땅속'},seasons:{spring:'봄',summer:'여름',autumn:'가을',winter:'겨울'},edibility:{edible:'식용',poisonous:'독',varies:'종에 따라 다름'}};
 try{
   const [readme,...sp]=await Promise.all(['about',...FILES].map(f=>get('wiki/'+f+'.md')));
   FILES.forEach((f,i)=>DATA.species[f.slice(0,2)]=sp[i]);
+  META=Object.fromEntries(JSON.parse(await get('data/species.json')).map(m=>[m.id,m]));
   DATA.about=readme.replace(/^# .*$/m,'# 도감 소개').replace(/^## 템플릿[\s\S]*?^### 작성 규칙/m,'## 작성 규칙').replace(/^## 첫 10종[\s\S]*?^### (생태 역할 분포)/m,'## $1');
 }catch(e){document.getElementById('md').textContent='도감 파일을 불러오지 못했다: '+e.message;return}
 const S={
-'01':{role:'균근',v:[{l:'기본',p:{R:'#d62828',r:'#8e1b1b',W:'#f4f1e8',w:'#cfc6b0'},m:[
+'01':{v:[{l:'기본',p:{R:'#d62828',r:'#8e1b1b',W:'#f4f1e8',w:'#cfc6b0'},m:[
 '.....RRRRRR.....','...RRWRRRRWRR...','..RRRRRRWRRRRR..','.RWRRRRRRRRRWRR.','.RRRRWRRRRRRRRR.','RRWRRRRRRWRRRRWR','rrrrrrrrrrrrrrrr','......WWww......','.....wWWWWw.....','......WWww......','......WWww......','.....WWWwww.....','....WWWWwwww....','.....wwwwww.....']}]},
-'02':{role:'부생',v:[{l:'기본',p:{B:'#7a4a2a',b:'#a86f45',c:'#ede3cf',L:'#5b4a3a',l:'#3e3228'},m:[
+'02':{v:[{l:'기본',p:{B:'#7a4a2a',b:'#a86f45',c:'#ede3cf',L:'#5b4a3a',l:'#3e3228'},m:[
 '....bBBBBb......','..bBBcBBBBBb....','..BBBBBBcBBB....','..cccccccccc.bb.','.....LL....bBBBb','.....LL....ccccc','LLLLLLLLLLLLLLLL','LlllLLlllLLLllLL','LLLLLLLLLLLLLLLL','LllLLLLlllLLllLL','LLLLLLLLLLLLLLLL']}]},
-'03':{role:'균근',v:[{l:'기본',p:{B:'#8a5a3b',b:'#5e3a24',W:'#f2eadb',w:'#d6cab2',G:'#7a6a3a',g:'#5a4e2a'},m:[
+'03':{v:[{l:'기본',p:{B:'#8a5a3b',b:'#5e3a24',W:'#f2eadb',w:'#d6cab2',G:'#7a6a3a',g:'#5a4e2a'},m:[
 '.....bBBBBb.....','...BBbBBBbBBB...','..BBBBBbBBBBbB..','..bBBbBBBBbBBB..','...WWWWWWWWWW...','.....WWWWWw.....','.....WWWWWw.....','.....WWWWWw.....','.....WWWWWw.....','....WWWWWWww....','..G.GG.GG.G.GG..','GgGGgGGgGGgGgGGg']}]},
-'04':{role:'부생',v:[{l:'야생형',p:{O:'#c8792a',o:'#e8a85a',Y:'#e9d9a0',D:'#3b2418',L:'#5b4a3a'},m:[
+'04':{v:[{l:'야생형',p:{O:'#c8792a',o:'#e8a85a',Y:'#e9d9a0',D:'#3b2418',L:'#5b4a3a'},m:[
 '..oOO.....oOO...','.OOOOO...OOOOO..','..YY......YY....','...Y..oOO.Y.....','...Y.OOOOOY.....','...YY..Y..Y.....','....Y..Y.YY.....','....DY.YY.D.....','....DDYYYDD.....','.....DDDDD......','LLLLLLLLLLLLLLLL']},
 {l:'재배형',p:{W:'#f7f3e8',s:'#e9e3d2',k:'#d9d2c0',G:'#6b8a9a'},m:[
 '.W..W.W..W.W..W.','.s..s.s..s.s..s.','..s.s.s..s.s.s..','..s.s.s..s.s.s..','..s..s.s.s.s.s..','...s.s.s.s.s.s..','...s.s.s.s.s....','....s.s.s.s.s...','....ssssssssss..','.....kkkkkkkk...','....GGGGGGGGGG..','....GGGGGGGGGG..','....GGGGGGGGGG..']}]},
-'05':{role:'부생',v:[{l:'낮',p:{L:'#5b4a3a',l:'#3e3228',B:'#9a6b3f',b:'#c08a55',g:'#ede6d6'},m:[
+'05':{v:[{l:'낮',p:{L:'#5b4a3a',l:'#3e3228',B:'#9a6b3f',b:'#c08a55',g:'#ede6d6'},m:[
 'LLLl............','LLLlbBBBb.......','LLLlBBBBBBb.....','LLLlggggggg.....','LLLl............','LLLlbBBBBb......','LLLlBBBBBBBb....','LLLlgggggggg....','LLLl............','LLLlbBBb........','LLLlggggg.......','LLLl............','LLLl............']},
 {l:'밤',p:{L:'#1c1a20',l:'#121016',B:'#2a2630',b:'#353040',g:'#b8f5c8'},m:null}]},
-'06':{role:'부생',v:[{l:'기본',p:{H:'#4b5a2a',W:'#f6f2e6',n:'#e6e0cc',E:'#e6d9c0'},m:[
+'06':{v:[{l:'기본',p:{H:'#4b5a2a',W:'#f6f2e6',n:'#e6e0cc',E:'#e6d9c0'},m:[
 '......HHHH......','.....HHHHHH.....','.....HHHHHH.....','....nWHHHHWn....','....n.nWWn.n....','...n.n.WW.n.n...','...nn.nWWn.nn...','..n.n.nWWn.n.n..','..nn.n.WW.n.nn..','..n.n.nWWn.n.n..','.n.n.n.WW.n.n.n.','.nn.n.nWWn.n.nn.','.......WW.......','.....EEWWEE.....','....EEEEEEEE....']},
 {l:'노랑 변이',p:{H:'#4b5a2a',W:'#f6f2e6',n:'#f2c230',E:'#e6d9c0'},m:null}]},
-'07':{role:'부생',v:[{l:'흰 원통',p:{W:'#f4f0e6',b:'#b89a7a',p:'#e2b4b0',K:'#141018',s:'#e9e3d2'},m:[
+'07':{v:[{l:'흰 원통',p:{W:'#f4f0e6',b:'#b89a7a',p:'#e2b4b0',K:'#141018',s:'#e9e3d2'},m:[
 '......WWWW......','.....WbWWWW.....','.....WWWWbW.....','.....WbWWWW.....','.....WWWbWW.....','.....WWWWWW.....','.....WbWWWW.....','.....WWWWbW.....','.....pWWWWp.....','.....pWWWWp.....','.......ss.......','.......ss.......','.......ss.......','......ssss......']},
 {l:'녹는 중',p:{W:'#f4f0e6',b:'#b89a7a',p:'#e2b4b0',K:'#141018',s:'#e9e3d2'},m:[
 '................','................','......WWWW......','.....WbWWWW.....','.....WWWWbW.....','.....pWbWWp.....','.....KpWWpK.....','.....KKppKK.....','.....K.KK.K.....','.......ss.......','.....K.ss.......','.......ss..K....','.......ss.......','...KKKssssKKK...']}]},
-'08':{role:'기생',v:[{l:'기본',p:{O:'#f07a1a',o:'#c4500f',P:'#8a6a3e',p:'#6a4e2a',G:'#4a3a28',g:'#3a2c1e'},m:[
+'08':{v:[{l:'기본',p:{O:'#f07a1a',o:'#c4500f',P:'#8a6a3e',p:'#6a4e2a',G:'#4a3a28',g:'#3a2c1e'},m:[
 '.......oo.......','......oOOo......','......OOOO......','......OOOO......','.......OO.......','.......OO....oo.','.......OO...oOO.','.......OO....O..','.......OO...OO..','GGGGGGGOOGGGOGGG','GgGGGgPPPPPgGGgG','GGgGPPpPPpPPGgGG','GgGGGPPPPPPGGGgG','GGGgGGGGGGGGgGGG']}]},
-'09':{role:'부생',v:[{l:'흰색',p:{L:'#5a4636',l:'#3e3228',W:'#f5f1e6',s:'#d8cfbc'},m:[
+'09':{v:[{l:'흰색',p:{L:'#5a4636',l:'#3e3228',W:'#f5f1e6',s:'#d8cfbc'},m:[
 'LLl.............','LLl..WWWWWW.....','LLlWWWWWWWWWW...','LLlWWWWWWWWWWW..','LLlWWWWWWWWWWW..','LLlWsWsWsWsWsW..','LLl.s.sWs.sWs...','LLl.s.s.s.s.s...','LLl...s...s.....','LLl.............','LLl.............']},
 {l:'분홍 변이',p:{L:'#5a4636',l:'#3e3228',W:'#f2c9c4',s:'#d9a8a2'},m:null}]},
-'10':{role:'균근',v:[{l:'땅속',p:{y:'#9cbf5a',g:'#6d9a3a',G:'#5d8a3a',B:'#9c8463',S:'#6b5238',K:'#2a211c',k:'#4a3b30'},m:[
+'10':{v:[{l:'땅속',p:{y:'#9cbf5a',g:'#6d9a3a',G:'#5d8a3a',B:'#9c8463',S:'#6b5238',K:'#2a211c',k:'#4a3b30'},m:[
 'y..y.......y..y.','gyg.y......ygy.g','GGGGBBBBBBBGGGGG','SSSSSSSSSSSSSSSS','SSSSSSKKKKSSSSSS','SSSSSKKkKKKSSSSS','SSSSKKKKKkKKSSSS','SSSSKkKKKKKKSSSS','SSSSKKKKkKKKSSSS','SSSSSKKKKKKSSSSS','SSSSSSSKKKSSSSSS','SSSSSSSSSSSSSSSS']},
 {l:'단면',p:{y:'#9cbf5a',g:'#6d9a3a',G:'#5d8a3a',B:'#9c8463',S:'#6b5238',K:'#2a211c',k:'#e6dccb'},m:[
 '................','................','................','.....KKKKKK.....','....KKkKKkKK....','...KKkkKkKkKK...','...KkKKkKKkKK...','...KKkKkkKkKK...','...KkKKkKKKkK...','....KKkKkKKK....','.....KKKKKK.....','................']}]}
@@ -203,6 +210,8 @@ const open=async(k,sha)=>{if(!S[k])k='01';let text=DATA.species[k];
   if(sha){try{text=await get(`https://raw.githubusercontent.com/${REPO}/${sha}/${fileOf(k)}`)}catch(e){sha=null}}
   cur=k;vi=0;rev=sha||null;
   const old=$('old');old.textContent='';if(rev){old.append('예전 판('+rev.slice(0,7)+')을 보고 있다. ');const a=document.createElement('a');a.href='#m'+k;a.textContent='최신 판 보기';old.append(a)}
+  const m=META[k],dl=$('meta');dl.textContent='';
+  [['생태 역할',L.role[m.role],'role'],['기질',L.substrate[m.substrate],'substrate'],['숙주',m.hosts.join(', ')||'없음','hosts'],['계절',m.seasons.map(x=>L.seasons[x]).join('·')+(m.months?' ('+m.months.join(', ')+'월)':'')+(m.season_region!=='KR'?' · 유럽 기준':''),'months'],['재배',m.cultivable===null?'자료 없음':m.cultivable?'가능':'불가','cultivable'],['식용/독성',L.edibility[m.edibility]+' (참고용, 섭취 판단 금지)','edibility'],['특성',m.traits.join(', '),'traits']].forEach(([t,v,key])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=t;dd.textContent=v;if(m.unverified.includes(key)){const q=document.createElement('span');q.className='q';q.textContent=' 확인 필요';dd.append(q)}dl.append(dt,dd)});
   $('tEdit').href=`https://github.com/${REPO}/edit/main/${fileOf(k)}`;showTab('read');
   const el=document.getElementById('md');el.innerHTML=md(text);wrapTables(el);
   el.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
@@ -214,7 +223,7 @@ const route=()=>{const m=location.hash.match(/^#m(\d\d)(?:-([0-9a-f]{40}))?$/);o
 addEventListener('hashchange',route);route();
 const step=d=>{const i=(ids.indexOf(cur)+d+ids.length)%ids.length;location.hash='m'+ids[i]};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&S[b.dataset.k].role!==f))});
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&L.role[META[b.dataset.k].role]!==f))});
 const ab=document.getElementById('about');ab.innerHTML=md(DATA.about);wrapTables(ab);
 ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{if(!/^https?:/.test(a.getAttribute('href')))a.href='wiki/'+a.getAttribute('href');a.target='_blank';a.rel='noopener'}});
 commits('&path=wiki').then(l=>revList($('recent'),l)).catch(e=>{$('recent').textContent=e.message});

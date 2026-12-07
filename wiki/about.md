@@ -1,4 +1,4 @@
-# 버섯 도감 v0.1 — 픽셀 아트 게임 기획용
+# 버섯 도감 v0.2 — 픽셀 아트 게임 기획용
 
 일반 위키가 아니라 **게임 오브젝트로서 매력 있는 버섯**을 고르고, 게임 규칙으로 옮길 수 있는 구조로 정리한 리서치 문서다.
 
@@ -34,7 +34,7 @@
 - **경고 문구:** 식용/독성을 언급하는 모든 파일 상단에 경고 문구를 넣었다
 - **묶음 이름:** 동충하초와 트러플은 여러 종을 묶는 이름이다. 대표종을 정하고, 사실마다 어느 종 이야기인지 적었다
 
-## 첫 10종
+## 수록 종 (20종)
 
 | # | 국문명 | 학명 | 한 줄 포인트 | 친숙도 | 파일 |
 |---|---|---|---|---|---|
@@ -48,52 +48,42 @@
 | 08 | 동충하초 | *Cordyceps militaris* 외 | 곤충+곤봉 2단 실루엣 | 진입점+발견 | [08](08-cordyceps.md) |
 | 09 | 노루궁뎅이 | *Hericium erinaceus* | 갓 없는 흰 털 뭉치 | 발견 | [09](09-hericium-erinaceus.md) |
 | 10 | 트러플 | *Tuber melanosporum* 외 | 보이지 않는 땅속 버섯 | 진입점→발견 | [10](10-tuber.md) |
+| 11 | 영지 | *Ganoderma lingzhi* | 옻칠 광택의 선반형, 십장생 불로초 | 진입점 | [11](11-ganoderma-lingzhi.md) |
+| 12 | 붉은사슴뿔버섯 | *Trichoderma cornu-damae* | 영지와 같은 그루터기에 나는 맹독 닮은꼴 | 발견 | [12](12-trichoderma-cornu-damae.md) |
+| 13 | 느타리 | *Pleurotus ostreatus* | 선충을 죽이는 식탁의 버섯 | 진입점→발견 | [13](13-pleurotus-ostreatus.md) |
+| 14 | 뽕나무버섯 | *Armillaria mellea* | 숲을 죽이는 검은 구두끈, 빛나는 균사 | 발견 | [14](14-armillaria-mellea.md) |
+| 15 | 말불버섯 | *Lycoperdon perlatum* | 건드리면 포자를 뿜는 주머니 | 진입점 | [15](15-lycoperdon-perlatum.md) |
+| 16 | 먼지버섯 | *Astraeus hygrometricus* | 습도에 따라 열리고 닫히는 별 | 발견 | [16](16-astraeus-hygrometricus.md) |
+| 17 | 독우산광대버섯 | *Amanita virosa* | 식용 흰 버섯을 닮은 순백의 맹독 | 발견 | [17](17-amanita-virosa.md) |
+| 18 | 목이 | *Auricularia heimuer* | 말랐다가 비에 되살아나는 귀 | 진입점 | [18](18-auricularia.md) |
+| 19 | 꾀꼬리버섯 | *Cantharellus cibarius* | 노란 깔때기, 재배가 어려운 채집 버섯 | 발견 | [19](19-cantharellus.md) |
+| 20 | 술잔버섯 | *Sarcoscypha coccinea* | 겨울 숲의 붉은 컵 | 발견 | [20](20-sarcoscypha-coccinea.md) |
 
-### 생태 역할 분포 (첫 10종)
-- **균근:** 광대버섯, 송이, 트러플
-- **부생:** 표고, 팽이, 화경버섯, 망태버섯, 먹물버섯, 노루궁뎅이(부생과 약한 기생의 경계)
-- **곤충 기생:** 동충하초
+### 생태 역할 분포 (20종)
+- **균근:** 광대버섯, 송이, 트러플, 먼지버섯, 독우산광대버섯, 꾀꼬리버섯
+- **부생:** 표고, 팽이, 화경버섯, 망태버섯, 먹물버섯, 노루궁뎅이, 영지, 붉은사슴뿔버섯(역할 확인 필요), 느타리, 말불버섯, 목이, 술잔버섯
+- **기생:** 동충하초(곤충), 뽕나무버섯(나무. 부생도 겸한다)
 
-다음 후보에서는 식물 병원균(뽕나무버섯)과 선반·컵·별·젤리 형태로 공백을 채운다.
+### 닮은꼴 쌍 *(기획 의견)*
+- 영지 ↔ 붉은사슴뿔버섯: 같은 그루터기, 녹각 형태가 비슷하다
+- 느타리 ↔ 화경버섯: 낮에는 같은 모양, 밤에만 구분된다
+- 광대버섯 ↔ 독우산광대버섯: 같은 속, 색만 다르다
+- 꾀꼬리버섯 ↔ 개나리광대버섯(미수록): 같은 노란색
+- 먹물버섯 ↔ 두엄먹물버섯(미수록)
 
-## 다음에 추가할 후보 10종
+## 다음 후보 *(기획 의견)*
 
-> 후보 리서치는 1차 조사다. 각주가 없는 이유 문장은 *(기획 의견)* 이며, 국명과 학명 대응은 국가생물종목록 대조가 필요하다 **(확인 필요)**.
-
-| # | 국문명 | 학명 | 채우는 공백 / 이유 | 근거 |
-|---|---|---|---|---|
-| 1 | 영지 | *Ganoderma lucidum* 계열 | 첫 **선반형** 실루엣이다. 윤기 나는 콩팥 모양이고, 동아시아에서 장수의 상징('불로초')이다 | 장수 상징 [c1] |
-| 2 | 붉은사슴뿔버섯 | *Trichoderma cornu-damae* | 붉은 손가락 모양의 **산호형**이다. 어리거나 마른 상태에서 영지와 매우 비슷해 **영지와 짝을 이루는 함정 카드**가 된다. 맹독 | 영지 오인, 맹독 [c2]. 한국·일본 산지 [c3] |
-| 3 | 느타리 | *Pleurotus ostreatus* | 친숙한 식용 버섯인데 실은 **선충을 죽여 소화하는 육식 버섯**이다. 화경버섯의 오인 상대이기도 하다 | 선충 포식 [c4]. 화경 오인은 [05](05-omphalotus-japonicus.md) 참조 |
-| 4 | 뽕나무버섯 | *Armillaria* spp. | **나무 병원균**이다. 미국 오리건의 *A. ostoyae* 개체는 세계에서 가장 큰 생물 중 하나로 꼽힌다. 한국 종(*A. mellea* 등)과의 대응은 **(확인 필요)** | 최대 생물 [c5] |
-| 5 | 말불버섯 | *Lycoperdon perlatum* | 둥근 **주머니형**이다. 누르거나 빗방울이 떨어지면 구멍으로 포자를 뿜는다 | 빗방울 포자 방출 [c6] |
-| 6 | 먼지버섯 | *Astraeus hygrometricus* / *A. koreanus* | **별형** 실루엣이다. 습도에 따라 껍질이 열리고 닫혀 '기압계'로 불린다. *A. koreanus*는 한국·일본에 분포 | 습도 반응, 분포 [c7] |
-| 7 | 독우산광대버섯 | *Amanita virosa* | 새하얀 '파괴의 천사'다. 광대버섯과 같은 속이라 **같은 속, 다른 얼굴**의 비교 학습에 좋다 | 치명적 독성 [c8] |
-| 8 | 목이 | *Auricularia* spp. (동아시아 식용종은 *A. heimuer*) | **귀 모양 젤리형**이다. 말렸다가 물에 불리면 3~4배로 되살아난다 | 건조와 재수화 [c9] |
-| 9 | 꾀꼬리버섯 | *Cantharellus cibarius* | 노란 **깔때기형**이며 균근 버섯이다. 살구 향이 나고, *Omphalotus*와 혼동되는 닮은꼴 쌍이다 | 향, 닮은꼴 [c10] |
-| 10 | 붉은주발버섯류 | *Sarcoscypha coccinea* 등 | 새빨간 **컵형**으로, 첫 자낭균 실루엣이다. 수천 개의 자낭이 동시에 터지며 소리를 낸다. 국명과 국내 분포종은 **(확인 필요)** | 포자 방출 소리 [c11] |
-
-**뺀 후보** *(기획 의견)*:
-- **싸리버섯:** 산호형 자리가 붉은사슴뿔버섯과 겹친다
-- **잎새버섯:** 16px에서 덩어리로 뭉개진다
-- **노란달걀버섯:** 광대버섯 속이 이미 둘이다
+11~20번을 고를 때 뺐던 종과, 닮은꼴 쌍을 완성하려면 필요한 종이다.
+- **개나리광대버섯:** 꾀꼬리버섯의 닮은꼴 독버섯. 국내 사망 사고 원인종으로 꼽힌다 ([17 문서](17-amanita-virosa.md) 출처 참조)
+- **두엄먹물버섯:** 먹물버섯의 닮은꼴
+- **싸리버섯:** 산호형. 붉은사슴뿔버섯과 형태가 겹쳐 뺐다
+- **잎새버섯:** 재배 이야기는 좋지만 16px에서 덩어리로 뭉개진다
+- **노란달걀버섯:** 광대버섯 속이 이미 둘이라 뺐다
 - **개암버섯:** 실루엣이 평범하다
-
-### 후보 출처
-- [c1] Lingzhi (mushroom) — Wikipedia — https://en.wikipedia.org/wiki/Lingzhi_%28mushroom%29
-- [c2] 붉은사슴뿔버섯 농촌진흥청 경고 기사 — 시대신문 — https://www.sidae.com/article/2015050707288055016
-- [c3] Trichoderma cornu-damae — Wikipedia — https://en.wikipedia.org/wiki/Trichoderma_cornu-damae
-- [c4] Pleurotus ostreatus — Wikipedia — https://en.wikipedia.org/wiki/Pleurotus_ostreatus
-- [c5] Armillaria ostoyae — Wikipedia — https://en.wikipedia.org/wiki/Armillaria_ostoyae
-- [c6] Lycoperdon perlatum — Wikipedia — https://en.wikipedia.org/wiki/Lycoperdon_perlatum
-- [c7] Astraeus hygrometricus — Wikipedia — https://en.wikipedia.org/wiki/Astraeus_hygrometricus
-- [c8] Amanita virosa — Wikipedia — https://en.wikipedia.org/wiki/Amanita_virosa
-- [c9] Auricularia auricula-judae — Wikipedia — https://en.wikipedia.org/wiki/Auricularia_auricula-judae
-- [c10] Cantharellus cibarius — Wikipedia — https://en.wikipedia.org/wiki/Cantharellus_cibarius
-- [c11] Sarcoscypha coccinea — Wikipedia — https://en.wikipedia.org/wiki/Sarcoscypha_coccinea
 
 ## 이번 버전의 한계와 다음 할 일
 - **국가생물종목록과 다른 이름:** 화경버섯(목록 국명 화경솔밭버섯), 망태버섯(망태말뚝버섯), 팽이(목록은 *F. velutipes* 유지)는 널리 쓰이는 이름이나 최신 분류를 따랐다. 차이는 각 문서의 메모에 적었다
-- **남은 확인 필요 8곳:** 광대버섯 국내 발생 월, 송이 최근 대일 수출 통계, 화경버섯(겹쳐 나는 형태, 백색부후, 연도별 중독 통계, 현행 멸종위기 지정), 먹물버섯 식약처 통계, 노루궁뎅이 국내 기주
-- **위키백과 의존:** 일부 사실이 위키백과에 의존한다. 1차 문헌으로 교체하는 것이 다음 버전 과제다
+- **남은 확인 필요 34곳:** 01~10번에 8곳, 11~20번에 26곳이 남아 있다. 11~20번은 국내 발생 월과 국내 기주 수종이 대부분이다. 술잔버섯(5곳)은 국내 자료가 특히 적다
+- **국가생물종목록과 다른 이름(11~20번):** 영지(목록 국명 불로초, *G. lucidum*), 붉은사슴뿔버섯(목록은 옛 속명 *Podostroma*), 목이(목록은 *A. auricula-judae*), 꾀꼬리버섯(국내 표본은 *C. anzutake*로 확인)은 각 문서의 메모에 차이를 적었다
+- **위키백과 의존:** 일부 사실이 위키백과와 First Nature 같은 2차 자료에 의존한다. 1차 문헌으로 교체하는 것이 다음 버전 과제다
 - **시점이 다른 수치:** 가격과 생산량은 기사 시점(연도 표기)의 수치다

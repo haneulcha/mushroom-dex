@@ -2,14 +2,13 @@
 
 > ⚠️ 식용/독성 정보는 **참고용, 섭취 판단 금지.** 야생 버섯은 전문가도 오동정합니다. 이 문서는 게임 기획 자료이며 조리법·섭취 방법을 다루지 않습니다.
 
-> **대표종 선정 메모:** '망태버섯'이 국가생물종목록에서 정확히 어느 종을 가리키는지 원문을 확인하지 못했다 **(확인 필요)**.
-> - 이 문서는 흰 그물을 가진 *Phallus indusiatus*를 대표종으로 둔다
-> - 국내 문헌에서 *P. indusiatus*가 '망태말뚝버섯'으로 실려 있다는 정보도 있으나, 원문 미확인이다 **(확인 필요)**
-> - 대조군은 노란 그물을 가진 *Phallus luteus*다. 국명 '노랑망태버섯'과의 대응은 **(확인 필요)**
+> **이름 메모:** 이 문서는 흰 그물을 가진 *Phallus indusiatus*를 다루며, 널리 쓰이는 이름 '망태버섯'을 문서 제목으로 유지한다.
+> - 국가생물종목록에서 *P. indusiatus*의 현재 국명은 **망태말뚝버섯**이다 [4]. '망태버섯'은 이명 *Dictyophora indusiata*에 붙어 있던 이전 국명이다 [5]
+> - 대조군은 노란 그물을 가진 **노랑망태버섯** *Phallus luteus*로, 국가생물종목록에 독립종으로 실려 있다 [4]
 > - 국내 문헌은 옛 속명 *Dictyophora*를 '망태버섯속'으로 부른다 [1]
 
 ## 1. 이름
-- 국문명: 망태버섯 (국가생물종목록 기준 국명은 **확인 필요**). 대조군은 노랑망태버섯
+- 국문명: 망태버섯 (국가생물종목록 국명은 망태말뚝버섯 [4][5]). 대조군은 노랑망태버섯 [4]
 - 학명: *Phallus indusiatus* [2]. 대조군은 *Phallus luteus* [3]
 - 영문명: Basket stinkhorn, bamboo mushroom, long net stinkhorn, crinoline stinkhorn, bridal veil, veiled lady [2]
 
@@ -24,11 +23,12 @@
 
 ## 3. 서식지와 기질
 - 기름진 흙과 잘 썩은 목질 재료에 난다 [2]
-- 아시아에서는 큰비 뒤 대나무 숲에 나기도 한다 [2]
+- 아시아에서는 큰비 뒤 대나무 숲에 나기도 한다 [2]. 국내 문헌도 대나무 숲에 자생하며 대나무 낙엽을 분해하는 부후균이라고 설명한다 [6]
 - 대조군 *P. luteus*는 중국·한국·일본·인도 등 아시아에 널리 분포한다 [3]
 
 ## 4. 계절
-국내 발생 시기(장마철, 7~8월 추정)는 **(확인 필요)**
+- 망태버섯: 온도가 높고 비가 많은 7~8월에 발생한다 [6]
+- 노랑망태버섯: 6~9월에 발생하며 우리나라 전역에서 관찰된다 [7]
 
 ## 5. 생태 역할
 **부생균.** 썩은 목질과 유기물을 분해한다 [2]
@@ -38,7 +38,7 @@
 - **냄새로 파리를 부른다.** 기본체는 썩은 고기 같은 들큰한 악취를 낸다 [2]. 파리 등 곤충이 이를 먹고 다른 곳에 포자를 옮긴다 [2]
 
 ## 7. 인간과의 관계
-- **식용 (참고용, 섭취 판단 금지):** *P. indusiatus*는 동아시아에서 식용·별미로 분류된다 [2]. *P. luteus*의 식용 여부는 **(확인 필요)**
+- **식용 (참고용, 섭취 판단 금지):** *P. indusiatus*는 동아시아에서 식용·별미로 분류된다 [2]. 산림청 국립산림과학원은 노랑망태버섯도 식용이 가능하다고 적으면서, 야생에서 함부로 채취해 먹지 말라고 경고한다 [7]
 - **재배·경제:** 중국에서 1979년부터 상업 재배됐고, 주산지는 푸젠성이다 [2]. 1998년 생산량은 약 1,100톤이었다 [2]. 가격은 1982년 kg당 약 770달러에서 2000년 10~20달러로 떨어졌다 [2]
 - **별명:** '베일 쓴 여인', '신부의 면사포' 같은 영어 이름이 있다 [2]
 
@@ -57,3 +57,7 @@
 1. 망태버섯속(Dictyophora sp.) 관련 국내 논문 — KoreaScience — https://koreascience.kr/article/JAKO200204637437854.page?lang=ko
 2. Phallus indusiatus — Wikipedia — https://en.wikipedia.org/wiki/Phallus_indusiatus
 3. Phallus luteus — Wikipedia — https://en.wikipedia.org/wiki/Phallus_luteus
+4. 국가생물종목록(국립생물자원관) '망태' 검색 결과: 망태말뚝버섯 *Phallus indusiatus* Vent. 1798, 노랑망태버섯 *Phallus luteus* (Liou & L. Hwang) T. Kasuya 2009 — https://species.nibr.go.kr/
+5. 국가생물종목록 이명 정보: 망태버섯 = *Dictyophora indusiata* (Vent.) Desv. 1809 — https://species.nibr.go.kr/gwsvc/ktsn/api/v1/public/taxon/120000009800/synonym-info
+6. 망태버섯 관련 논문 — 한국버섯학회지 11(4), 2013 — https://koreascience.kr/article/JAKO201307954512502.pdf
+7. 노랑망태버섯 보도자료(국립산림과학원, 2021-12-06) — 산림청 — https://www.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?nttId=3165276&bbsId=BBSMSTR_1036&mn=NKFS_04_02_01

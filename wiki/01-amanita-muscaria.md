@@ -21,7 +21,7 @@
 
 ## 4. 계절
 - 북미 대부분 지역에서 여름~가을에 발생한다 [2]
-- 한국 내 발생 시기는 **(확인 필요)**
+- 한국민족문화대백과는 장마철에서 여름에 나는 버섯으로 광대버섯을 든다 [4]. 종 단위의 발생 월을 적은 국내 자료는 **(확인 필요)**
 
 ## 5. 생태 역할
 - **외생균근(공생).** 숲의 나무들과 공생 관계를 맺는다 [2]
@@ -52,3 +52,4 @@
 1. 광대버섯 — 위키백과(한국어) — https://ko.wikipedia.org/wiki/광대버섯
 2. Amanita muscaria — Wikipedia — https://en.wikipedia.org/wiki/Amanita_muscaria
 3. 광대버섯(Amanita muscaria) 관련 국내 논문 — KoreaScience — https://koreascience.kr/article/JAKO200928038435841.page
+4. 버섯 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0022502

@@ -2,7 +2,7 @@
 
 > ⚠️ 식용/독성 정보는 **참고용, 섭취 판단 금지.** 야생 버섯은 전문가도 오동정합니다. 이 문서는 게임 기획 자료이며 조리법·섭취 방법을 다루지 않습니다.
 
-> **주의:** 이 문서는 먹물버섯 *Coprinus comatus*만 다룬다. 이름이 비슷한 **두엄먹물버섯** *Coprinopsis atramentaria*와는 다른 종이다. 두 종의 정보가 섞이지 않도록 이 문서에는 *C. comatus*에 대한 출처만 썼다.
+> **주의:** 이 문서는 먹물버섯 *Coprinus comatus*만 다룬다. 이름이 비슷한 **두엄먹물버섯** *Coprinopsis atramentaria*와는 다른 종이다. 산림청은 두 종을 모양이 비슷한 독버섯·식용버섯 쌍으로 소개한다 [5].
 
 ## 1. 이름
 - 국문명: 먹물버섯 [1]
@@ -31,9 +31,9 @@
 - **선충 포식 논쟁.** 선충(*Panagrellus redivivus*)을 죽이는 선충포식성 균으로 소개되곤 한다 [3]. 그러나 2026년 *Mycologia* 논문은 이 균이 선충을 포획하거나 먹지 않는다고 반박했다. 문제의 구조는 균을 먹는 동물에 대한 방어용일 수 있다고 제안한다 [4]. 게임에서는 **"논쟁 중"**으로 다룬다
 
 ## 7. 인간과의 관계
-- **식용 (참고용, 섭취 판단 금지):** 국립수목원 『우리나라 독버섯 생태도감』은 '독버섯과 헷갈리는 식용버섯'으로 분류한다 [1]. 두엄먹물버섯과의 혼동 위험에 대한 국내 자료는 **(확인 필요)**
-- **잉크:** 녹은 액체를 반영구 잉크로 쓸 수 있다는 서술이 있다 [2]. 역사적으로 필기용 잉크로 쓰인 종이 *C. comatus*인지 두엄먹물버섯 등 먹물버섯류 전반인지는 **(확인 필요)**
-- 국내 중독 통계는 **(확인 필요)**
+- **식용 (참고용, 섭취 판단 금지):** 국립수목원 『우리나라 독버섯 생태도감』은 '독버섯과 헷갈리는 식용버섯'으로 분류한다 [1]. 산림청은 독버섯인 두엄먹물버섯과 식용인 먹물버섯을 닮은꼴 쌍으로 들며, 일반인이 구분하기 어렵다고 경고한다 [5]
+- **잉크:** 녹은 액체를 반영구 잉크로 쓸 수 있다는 서술이 있다 [2]. 먹물버섯류의 먹물은 옛날에 실제로 필기에 쓰였다 [6]. 다만 중요 문서용 잉크로 쓰였다고 명시된 종은 두엄먹물버섯이다 [7]. *C. comatus*만 특정한 기록은 찾지 못했다
+- 국내 중독 통계: 산림청이 꼽은 주요 중독 원인종 목록에 먹물버섯류는 없다 [5]. 식약처 통계 원자료는 조회하지 못했다 **(확인 필요)**
 
 ## 8. 4축 평가 *(기획 의견)*
 | 축 | 평가 | 한 줄 근거 |
@@ -51,3 +51,6 @@
 2. The dish on deliquescence in Coprinus species — Cornell Mushroom Blog(2008) — https://blog.mycology.cornell.edu/2008/07/01/the-dish-on-deliquescence-in-coprinus-species/comment-page-1
 3. Coprinus comatus — Wikipedia — https://en.wikipedia.org/wiki/Coprinus_comatus
 4. Clark University Biology Faculty Works #459 (Mycologia 2026) — https://commons.clarku.edu/faculty_biology/459
+5. 독버섯 주의 정책뉴스(산림청 인용) — 대한민국 정책브리핑 — https://www.korea.kr/news/policyNewsView.do?newsId=148676425
+6. Coprinus comatus, the shaggy mane — Tom Volk's Fungus of the Month (University of Wisconsin, 2004) — https://botit.botany.wisc.edu/toms_fungi/may2004.html
+7. Common inkcap — Woodland Trust — https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/common-inkcap/

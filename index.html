@@ -137,7 +137,7 @@ const FILES=['01-amanita-muscaria','02-lentinula-edodes','03-tricholoma-matsutak
 const get=async p=>{const r=await fetch(p);if(!r.ok)throw new Error(p+' '+r.status);return r.text()};
 const DATA={species:{}};
 try{
-  const [readme,...sp]=await Promise.all(['README.md',...FILES.map(f=>f+'.md')].map(get));
+  const [readme,...sp]=await Promise.all(['about',...FILES].map(f=>get('wiki/'+f+'.md')));
   FILES.forEach((f,i)=>DATA.species[f.slice(0,2)]=sp[i]);
   DATA.about=readme.replace(/^# .*$/m,'# 도감 소개').replace(/^## 템플릿[\s\S]*?^### 작성 규칙/m,'## 작성 규칙').replace(/^## 첫 10종[\s\S]*?^### (생태 역할 분포)/m,'## $1');
 }catch(e){document.getElementById('md').textContent='도감 파일을 불러오지 못했다: '+e.message;return}
@@ -185,7 +185,7 @@ let cur='01',vi=0;
 const big=document.getElementById('big'),varEl=document.getElementById('var'),pal=document.getElementById('pal');
 const showVar=()=>{const v=S[cur].v[vi];draw(big,v);pal.innerHTML=Object.values(v.p).map(c=>`<span style="background:${c}" title="${c}"></span>`).join('');varEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===vi))};
 const $=id=>document.getElementById(id);
-const fileOf=k=>FILES.find(f=>f.startsWith(k))+'.md';
+const fileOf=k=>'wiki/'+FILES.find(f=>f.startsWith(k))+'.md';
 const fmt=d=>new Date(d).toLocaleDateString('ko-KR',{year:'numeric',month:'short',day:'numeric'});
 // ponytail: unauthenticated GitHub API, 60 requests/hour per visitor IP; cache or proxy if traffic grows
 const commits=async q=>{const r=await fetch(`https://api.github.com/repos/${REPO}/commits?per_page=30${q}`);if(!r.ok)throw new Error(r.status===403||r.status===429?'GitHub 조회 한도를 넘었다. 잠시 뒤 다시 시도해 달라.':'판 목록을 불러오지 못했다 ('+r.status+')');return r.json()};
@@ -216,8 +216,8 @@ const step=d=>{const i=(ids.indexOf(cur)+d+ids.length)%ids.length;location.hash=
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&S[b.dataset.k].role!==f))});
 const ab=document.getElementById('about');ab.innerHTML=md(DATA.about);wrapTables(ab);
-ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{a.target='_blank';a.rel='noopener'}});
-commits('').then(l=>revList($('recent'),l)).catch(e=>{$('recent').textContent=e.message});
+ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{if(!/^https?:/.test(a.getAttribute('href')))a.href='wiki/'+a.getAttribute('href');a.target='_blank';a.rel='noopener'}});
+commits('&path=wiki').then(l=>revList($('recent'),l)).catch(e=>{$('recent').textContent=e.message});
 })();
 </script>
 </html>

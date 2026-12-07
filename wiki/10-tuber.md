@@ -1,6 +1,6 @@
 # 10. 트러플 (*Tuber*)
 
-> **대표종 선정 메모:** 트러플(서양송로)은 *Tuber* 속 여러 종을 묶어 부르는 이름이다.
+> **대표종 선정 메모:** 트러플(송로버섯)은 *Tuber* 속 여러 종을 묶어 부르는 이름이다.
 > - **대표종:** 페리고르 검은 트러플 *Tuber melanosporum*
 > - **대조군:** 흰 트러플 *Tuber magnatum*
 > - **속 공통:** 속 전체에 해당하는 사실은 "속 공통"으로 표시했다.
@@ -8,7 +8,7 @@
 > ⚠️ 식용/독성 정보는 **참고용, 섭취 판단 금지.** 야생 버섯은 전문가도 오동정합니다. 이 문서는 게임 기획 자료이며 조리법·섭취 방법을 다루지 않습니다.
 
 ## 1. 이름
-- 국문명: 트러플, 서양송로 **(확인 필요: '서양송로' 표기의 공식 출처 미확인)**. 국내 보도에서 *Tuber* 속은 '덩이버섯속'으로 불린다 [6]
+- 국문명: 트러플, 송로버섯. 둘 다 국립국어원 우리말샘에 표제어로 실려 있다 [7][8]. '서양송로'는 표준국어대사전과 우리말샘에 없는 표기다 [9]. 국가생물종목록에서 *Tuber* 속의 국명은 덩이버섯속이다 [10]
 - 학명: *Tuber melanosporum* [1]. 대조군은 *Tuber magnatum* [3]
 - 영문명: Périgord black truffle [1] / White truffle [3]
 
@@ -60,3 +60,7 @@
 4. 여름갈고리덩이버섯 국내 첫 보고(1995) — KoreaScience — https://koreascience.kr/article/JAKO199503040108121.page?lang=ko
 5. Tuber himalayense 국내 미기록 보고 — KoreaScience — https://koreascience.kr/article/JAKO202117651436981.page?lang=ko
 6. 국립생물자원관 덩이버섯속 신종 후보 기사(2025.11) — 위키트리 — https://www.wikitree.co.kr/articles/1096467
+7. 우리말샘 '트러플' — 국립국어원 — https://opendict.korean.go.kr/search/searchResult?query=%ED%8A%B8%EB%9F%AC%ED%94%8C
+8. 우리말샘 '송로버섯' — 국립국어원 — https://opendict.korean.go.kr/search/searchResult?query=%EC%86%A1%EB%A1%9C%EB%B2%84%EC%84%AF
+9. 표준국어대사전 '서양송로' 검색(결과 0건) — 국립국어원 — https://stdict.korean.go.kr/search/searchResult.do?pageSize=10&searchKeyword=서양송로
+10. 국가생물종목록(국립생물자원관) '덩이버섯' 검색 결과: 덩이버섯과 > 덩이버섯속 — https://species.nibr.go.kr/

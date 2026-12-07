@@ -10,7 +10,7 @@
 ## 1. 이름
 - 국문명: 동충하초. 대표종 A는 번데기동충하초 [1]
 - 학명: A. *Cordyceps militaris* [1][2] / B. *Ophiocordyceps sinensis* [3]
-- 영문명: A. Scarlet caterpillar club **(확인 필요: 출처 페이지에서 영문 통칭을 직접 확인하지 못함)** / B. Caterpillar fungus, yartsa gunbu ("summer grass winter worm") [3]
+- 영문명: A. Scarlet caterpillarclub [6] / B. Caterpillar fungus, yartsa gunbu ("summer grass winter worm") [3]
 
 ## 2. 실루엣과 색 (도트 핵심 특징)
 - **A. 주황~빨강 곤봉.** 땅속의 죽은 번데기에서 곤봉 모양의 주황/빨강 자실체가 솟는다 [2]. 내부 조직은 흰색~연주황이다 [2]
@@ -21,10 +21,10 @@
 ## 3. 서식지와 기질
 - A: 땅속 번데기에 기생한다 [2]. 북반구 전역에 흔하다 [2]
 - B: 박쥐나방(ghost moth) 유충에 기생하며, 숙주는 대부분 *Thitarodes* 속이다 [3]. 해발 3,000~5,000m 고산 초지에 난다 [3]
-- 한국어 출처로 B의 숙주와 서식지를 확인하지는 못했다 **(확인 필요)**
+- 국내 문헌도 B를 박쥐나방 유충을 기주로 하며 해발 3,000m 이상의 티베트 등 고산지대에 자생하는 종으로 설명한다(구학명 *Cordyceps sinensis*로 표기) [7][8]
 
 ## 4. 계절
-- A: 유럽에서는 8~11월에 발생한다 [2]. 국내 시기는 **(확인 필요)**
+- A: 유럽에서는 8~11월에 발생한다 [2]. 국내에서는 1993년 6~9월 강원도 조사에서 7월경 장마철이 지나면서 다수 채집됐다 [9]. 조사 한 건의 결과라 전국 시기로 일반화하기는 어렵다
 - B: 이른 봄 고산 초지 흙 위로 올라오고, 6~7월이 채집철이다 [3]
 
 ## 5. 생태 역할
@@ -36,7 +36,7 @@
 
 ## 7. 인간과의 관계
 - **식용 (참고용, 섭취 판단 금지):** A는 북미 도감에서 식용 불가 또는 "아마도 식용"으로 분류된다. 중국에서는 신식품(novel food)으로 승인됐다 [2]
-- **재배(A):** 누에 번데기, 쌀, 액체 배지 등에서 재배할 수 있다 [2]. 국내 연구(전북농업기술원·농촌진흥청)에서는 현미 배지에서 병당 24.3g, 흑미 배지에서 20.5g의 자실체가 형성됐다 [5]. 국내 누에번데기 재배 현황은 **(확인 필요)**
+- **재배(A):** 누에 번데기, 쌀, 액체 배지 등에서 재배할 수 있다 [2]. 국내 연구(전북농업기술원·농촌진흥청)에서는 현미 배지에서 병당 24.3g, 흑미 배지에서 20.5g의 자실체가 형성됐다 [5]. 현미에 누에번데기를 넣은 배지에서 약 50~65일 사이에 자실체가 형성됐다는 국내 연구도 있다 [10]. 살아 있는 누에에 키우는 '누에동충하초'는 눈꽃동충하초로, 다른 종이다 [7]
 - **채집 경제(B):** 2008년 가격은 kg당 3,000~18,000달러 이상이었다 [3]. 현지 가구 연간 현금 수입의 40%를 차지했다는 서술이 있으나, 해당 문장은 위키백과에서 인용 필요로 표시돼 있다 [3]
 - **보전(B):** 남획으로 IUCN 취약(Vulnerable) 등급에 올랐다 [3]
 
@@ -57,3 +57,8 @@
 3. Ophiocordyceps sinensis — Wikipedia — https://en.wikipedia.org/wiki/Ophiocordyceps_sinensis
 4. Ophiocordyceps unilateralis — Wikipedia — https://en.wikipedia.org/wiki/Ophiocordyceps_unilateralis
 5. 번데기동충하초 곡물배지 재배 연구 — KoreaScience — https://koreascience.kr/article/JAKO200714364646051.page?lang=ko
+6. Cordyceps militaris, Scarlet Caterpillarclub — First Nature — https://www.first-nature.com/fungi/cordyceps-militaris.php
+7. 동충하초 관련 논문(농촌진흥청 국립농업과학원) — 韓蠶學誌 50(2), 2012 — https://koreascience.kr/article/JAKO201206735658239.pdf
+8. 박쥐나방 동충하초 관련 논문 — 한국버섯학회지, 2015 — https://koreascience.kr/article/JAKO201534853187568.pdf
+9. 강원도 동충하초 채집 조사 — 한국균학회지, 1995 — https://www.koreascience.kr/article/JAKO199503040108842.page?lang=ko
+10. 동충하초 자실체 형성 균주 선발 — 한국균학회지, 1999 — https://koreascience.kr/article/JAKO199903040129266.page

@@ -81,6 +81,9 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
 .about{border-top:6px solid var(--field)}
 .about .md{max-width:980px}
 .foot{color:var(--soft);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.tags a{border:2px solid var(--line);padding:4px 10px;text-decoration:none;font-size:14px}
+#tagbar a{color:#ffcf4a}
 @media(max-width:900px){.grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.slot{padding:6px}.sci{display:none}.nm{font-size:16px}.entry{grid-template-columns:minmax(0,1fr)}.side{position:static;grid-template-columns:minmax(0,200px) minmax(0,1fr);align-items:start}}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.slot{padding:8px}.sci{display:block}.side{grid-template-columns:minmax(0,150px) minmax(0,1fr)}.md table{font-size:13px}.md th,.md td{padding:6px 4px}}
 @media(prefers-reduced-motion:reduce){.slot{transition:none}}
@@ -100,6 +103,7 @@ h1{font:400 clamp(36px,5vw,52px)/1.05 "Do Hyeon",sans-serif;letter-spacing:-.02e
         <button class="chip" data-f="기생" aria-pressed="false">기생</button>
       </div>
     </div>
+    <p class="sub" id="tagbar" hidden></p>
     <div class="grid" id="grid"></div>
   </div>
 </header>
@@ -212,12 +216,17 @@ for(const k in S){let last;for(const v of S[k].v){v.m=v.m||last;last=v.m}}
 const ids=FILES.map(f=>f.slice(0,2));
 const draw=(c,v)=>{const x=c.getContext('2d');x.clearRect(0,0,16,16);const off=16-v.m.length;v.m.forEach((row,y)=>[...row].forEach((ch,i)=>{const col=v.p[ch];if(col){x.fillStyle=col;x.fillRect(i,y+off,1,1)}}))};
 const md=s=>marked.parse(s);
+const TAG_RE=/^태그:\s*(.*)$/m;
+const tagsOf=t=>((t.match(TAG_RE)||[])[1]||'').split(',').map(x=>x.trim()).filter(Boolean);
+const tagLink=t=>`<a href="#tag-${encodeURIComponent(t)}">${t}</a>`;
 const wrapTables=el=>el.querySelectorAll('table').forEach(t=>{const d=document.createElement('div');d.className='scroll';t.before(d);d.append(t)});
 const name=k=>{const h=DATA.species[k].split('\n')[0];return h.replace(/^#\s*\d+\.\s*/,'')};
 const grid=document.getElementById('grid');
 grid.innerHTML=ids.map(k=>{const n=name(k);const ko=n.replace(/\s*\(.*$/,'');const sci=(n.match(/\((.*)\)/)||[])[1]||'';return `<button class="slot" data-k="${k}"><canvas width="16" height="16"></canvas><span class="no">No.${k}</span><span class="nm">${ko}</span><span class="sci">${sci.replace(/\*/g,'')}</span></button>`}).join('');
 grid.querySelectorAll('.slot').forEach(b=>{draw(b.querySelector('canvas'),S[b.dataset.k].v[0]);b.onclick=()=>{location.hash='m'+b.dataset.k;document.querySelector('main').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}});
-let cur='01',vi=0;
+let cur=null,vi=0,role='all',tag=null;
+const filter=()=>{grid.querySelectorAll('.slot').forEach(b=>{const k=b.dataset.k;b.classList.toggle('dim',(role!=='all'&&L.role[META[k].role]!==role)||(tag&&!tagsOf(DATA.species[k]).includes(tag)))});
+  const tb=document.getElementById('tagbar');tb.hidden=!tag;if(tag){const n=ids.filter(k=>tagsOf(DATA.species[k]).includes(tag)).length;tb.textContent=`태그 '${tag}' ${n}종 · `;const x=document.createElement('a');x.href='#';x.textContent='태그 해제';x.onclick=e=>{e.preventDefault();tag=null;filter()};tb.append(x)}};
 const big=document.getElementById('big'),varEl=document.getElementById('var'),pal=document.getElementById('pal');
 const showVar=()=>{const v=S[cur].v[vi];draw(big,v);pal.innerHTML=Object.values(v.p).map(c=>`<span style="background:${c}" title="${c}"></span>`).join('');varEl.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i===vi))};
 const $=id=>document.getElementById(id);
@@ -242,19 +251,23 @@ const open=async(k,sha)=>{if(!S[k])k='01';let text=DATA.species[k];
   const m=META[k],dl=$('meta');dl.textContent='';
   [['생태 역할',L.role[m.role],'role'],['기질',L.substrate[m.substrate],'substrate'],['숙주',m.hosts.join(', ')||'없음','hosts'],['계절',(m.seasons.map(x=>L.seasons[x]).join('·')||'자료 없음')+(m.months?' ('+m.months.join(', ')+'월)':'')+(m.season_region!=='KR'?' · 유럽 기준':''),'months'],['재배',m.cultivable===null?'자료 없음':m.cultivable?'가능':'불가','cultivable'],['식용/독성',L.edibility[m.edibility]+' (참고용, 섭취 판단 금지)','edibility'],['특성',m.traits.join(', '),'traits']].forEach(([t,v,key])=>{const dt=document.createElement('dt'),dd=document.createElement('dd');dt.textContent=t;dd.textContent=v;if(m.unverified.includes(key)){const q=document.createElement('span');q.className='q';q.textContent=' 확인 필요';dd.append(q)}dl.append(dt,dd)});
   $('tEdit').href=`https://github.com/${REPO}/edit/main/${fileOf(k)}`;showTab('read');
-  const el=document.getElementById('md');el.innerHTML=md(text);wrapTables(el);
+  const el=document.getElementById('md');el.innerHTML=md(text.replace(TAG_RE,''));wrapTables(el);
   el.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'});
+  const tg=tagsOf(text);if(tg.length)el.insertAdjacentHTML('beforeend','<p class="tags">'+tg.map(tagLink).join('')+'</p>');
   const vs=S[k].v;varEl.innerHTML=vs.length>1?vs.map((v,i)=>`<button data-i="${i}">${v.l}</button>`).join(''):'';
   varEl.querySelectorAll('button').forEach(b=>b.onclick=()=>{vi=+b.dataset.i;showVar()});
   big.setAttribute('aria-label',name(k)+' 스프라이트');
   grid.querySelectorAll('.slot').forEach(b=>b.setAttribute('aria-current',b.dataset.k===k));showVar()};
-const route=()=>{const m=location.hash.match(/^#m(\d\d)(?:-([0-9a-f]{40}))?$/);open(m?m[1]:'01',m&&m[2])};
+const route=()=>{const t=location.hash.match(/^#tag-(.+)$/);if(t){tag=decodeURIComponent(t[1]);filter();if(!cur)open('01');document.querySelector('header').scrollIntoView();return}
+  const m=location.hash.match(/^#m(\d\d)(?:-([0-9a-f]{40}))?$/);open(m?m[1]:'01',m&&m[2])};
 addEventListener('hashchange',route);route();
 const step=d=>{const i=(ids.indexOf(cur)+d+ids.length)%ids.length;location.hash='m'+ids[i]};
 document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{const f=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));grid.querySelectorAll('.slot').forEach(b=>b.classList.toggle('dim',f!=='all'&&L.role[META[b.dataset.k].role]!==f))});
+document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{role=c.dataset.f;document.querySelectorAll('.chip').forEach(x=>x.setAttribute('aria-pressed',x===c));filter()});
 const ab=document.getElementById('about');ab.innerHTML=md(DATA.about);wrapTables(ab);
 ab.querySelectorAll('a').forEach(a=>{const m=a.getAttribute('href').match(/^(\d\d)-.*\.md$/);if(m)a.href='#m'+m[1];else{if(!/^https?:/.test(a.getAttribute('href')))a.href='wiki/'+a.getAttribute('href');a.target='_blank';a.rel='noopener'}});
+const all={};ids.forEach(k=>tagsOf(DATA.species[k]).forEach(t=>all[t]=(all[t]||0)+1));
+if(Object.keys(all).length)ab.insertAdjacentHTML('beforeend','<h2>태그</h2><p class="tags">'+Object.entries(all).map(([t,n])=>tagLink(t).replace('</a>',` ${n}</a>`)).join('')+'</p>');
 commits('&path=wiki').then(l=>revList($('recent'),l)).catch(e=>{$('recent').textContent=e.message});
 })();
 </script>

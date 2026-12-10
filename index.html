@@ -92,6 +92,8 @@ body:not([data-page=dex]) .dexonly{display:none!important}
 body[data-page=about] #pAbout,body[data-page=recent] #pRecent,body[data-page=glossary] #pGloss,body[data-page=forest] #pForest{display:block}
 #tgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .part{max-width:200px}
+#tgrid .slot canvas,#pForest .big{background:repeating-conic-gradient(#cbdbe0 0 25%,#c2d4da 0 50%) 0 0/8.33% 8.33%}
+#pForest .big{border-color:#9fb6be}
 @media(max-width:600px){#tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 #pForest .entry{margin-top:32px}
 .meta a{color:var(--moss)}

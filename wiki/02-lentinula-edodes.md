@@ -51,3 +51,5 @@
 4. 표고 재배 자료 — 산림청 — https://www.forest.go.kr/kfs/images/data/down/imsan/imsan_02_01.pdf
 5. 건표고 등급 설명 기사 — 문화일보 — https://www.munhwa.com/article/11124483
 6. 화고 설명 기사 — 브라보마이라이프(이투데이) — https://bravo.etoday.co.kr/view/atc_view/3622
+
+태그: 재배

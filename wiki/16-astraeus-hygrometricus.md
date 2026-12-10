@@ -56,3 +56,5 @@
 3. Astraeus ryoocheoninii 기재 논문 서지(Mycotaxon 132:63) — Crossref — https://api.crossref.org/works/10.5248/132.63
 4. Astraeus hygrometricus, Barometer Earthstar — First Nature — https://www.first-nature.com/fungi/astraeus-hygrometricus.php
 5. Astraeus 계통 연구 — PMC — https://pmc.ncbi.nlm.nih.gov/articles/PMC3905946
+
+태그: 날씨반응, 별 모양

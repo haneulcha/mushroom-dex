@@ -61,3 +61,5 @@
 5. 국가생물종목록 이명 정보: 망태버섯 = *Dictyophora indusiata* (Vent.) Desv. 1809 — https://species.nibr.go.kr/gwsvc/ktsn/api/v1/public/taxon/120000009800/synonym-info
 6. 망태버섯 관련 논문 — 한국버섯학회지 11(4), 2013 — https://koreascience.kr/article/JAKO201307954512502.pdf
 7. 노랑망태버섯 보도자료(국립산림과학원, 2021-12-06) — 산림청 — https://www.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?nttId=3165276&bbsId=BBSMSTR_1036&mn=NKFS_04_02_01
+
+태그: 재배, 알에서 나옴

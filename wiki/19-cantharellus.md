@@ -55,3 +55,5 @@
 4. 가을철 버섯 안내(서부지방산림청) — 산림청 — https://west.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?nttId=2777699&bbsId=BBSMSTR_1036&pageUnit=10&pageIndex=1927&searchtitle=title&mn=UWST_03_02
 5. 꾀꼬리버섯 재배·교역 총설 전문(PMC11717058) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11717058/fullTextXML
 6. 버섯 독성 정보 — 농촌진흥청 농업유전자원센터 — https://genebank.rda.go.kr/microbe/toxicityInfo.do
+
+태그: 닮은꼴

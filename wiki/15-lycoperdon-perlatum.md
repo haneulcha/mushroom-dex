@@ -52,3 +52,5 @@
 3. 말불버섯 — 위키백과(한국어) — https://ko.wikipedia.org/wiki/말불버섯
 4. Lycoperdon perlatum — Wikipedia — https://en.wikipedia.org/wiki/Lycoperdon_perlatum
 5. 속리산 소나무림·참나무림 버섯 발생 조사 — KoreaScience — https://koreascience.kr/article/JAKO201015037856277.page
+
+태그: 날씨반응, 포자분출

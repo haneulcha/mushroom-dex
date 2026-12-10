@@ -53,3 +53,5 @@
 5. 봉화·울진 송이 공판 및 수출 기사(2014) — 매일신문 — https://www.imaeil.com/page/view/2014100210551432070
 6. 2010년 임산물 수출 보도자료(2011-03-05) — 산림청 — https://kna.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1036&mn=UKNA_05_02&nttId=397544
 7. 국내 버섯 산업 동향 논문 — 한국버섯학회지, 2023 — https://koreascience.or.kr/article/JAKO202314563745537.pdf
+
+태그: 고가

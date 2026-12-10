@@ -53,3 +53,5 @@
 2. Amanita muscaria — Wikipedia — https://en.wikipedia.org/wiki/Amanita_muscaria
 3. 광대버섯(Amanita muscaria) 관련 국내 논문 — KoreaScience — https://koreascience.kr/article/JAKO200928038435841.page
 4. 버섯 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0022502
+
+태그: 민속·신화

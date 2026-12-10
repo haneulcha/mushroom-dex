@@ -54,3 +54,5 @@
 5. 독버섯 주의 정책뉴스(산림청 인용) — 대한민국 정책브리핑 — https://www.korea.kr/news/policyNewsView.do?newsId=148676425
 6. Coprinus comatus, the shaggy mane — Tom Volk's Fungus of the Month (University of Wisconsin, 2004) — https://botit.botany.wisc.edu/toms_fungi/may2004.html
 7. Common inkcap — Woodland Trust — https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/fungi-and-lichens/common-inkcap/
+
+태그: 단명, 닮은꼴

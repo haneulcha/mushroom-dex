@@ -56,3 +56,5 @@
 7. 가을철 버섯 안내(중부지방산림청) — 산림청 — https://center.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1036&mn=UCNT_03_02&nttId=2777187
 8. Wang et al., J Nat Prod 2025 (PMID 39723452) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:39723452&format=json&resultType=core
 9. Mori et al., Biol Pharm Bull 2008 (PMID 18758067) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:18758067&format=json&resultType=core
+
+태그: 재배

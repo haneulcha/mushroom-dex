@@ -58,3 +58,5 @@
 8. 중독 증례 초록(PMID 27752639) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27752639&format=json&resultType=core
 9. 국내 첫 중독 보고 초록(PMID 23225831) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23225831&format=json&resultType=core
 10. 독버섯 주의 정책뉴스(산림청 인용, 2009) — 대한민국 정책브리핑 — https://www.korea.kr/news/policyNewsView.do?newsId=148676425
+
+태그: 닮은꼴, 맹독

@@ -64,3 +64,5 @@
 8. 우리말샘 '송로버섯' — 국립국어원 — https://opendict.korean.go.kr/search/searchResult?query=%EC%86%A1%EB%A1%9C%EB%B2%84%EC%84%AF
 9. 표준국어대사전 '서양송로' 검색(결과 0건) — 국립국어원 — https://stdict.korean.go.kr/search/searchResult.do?pageSize=10&searchKeyword=서양송로
 10. 국가생물종목록(국립생물자원관) '덩이버섯' 검색 결과: 덩이버섯과 > 덩이버섯속 — https://species.nibr.go.kr/
+
+태그: 재배, 고가

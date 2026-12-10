@@ -62,3 +62,5 @@
 6. 뽕나무버섯속 총설(2017) — KoreaScience — https://koreascience.kr/article/JAKO201714563376790.page?lang=ko
 7. 뽕나무버섯속 생물발광 연구 초록(PMID 30342622) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30342622&format=json&resultType=core
 8. 천마와 뽕나무버섯의 공생 조직 관찰(2000) — KoreaScience — https://koreascience.kr/article/JAKO200004637433905.page?lang=en
+
+태그: 발광

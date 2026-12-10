@@ -62,3 +62,5 @@
 8. 박쥐나방 동충하초 관련 논문 — 한국버섯학회지, 2015 — https://koreascience.kr/article/JAKO201534853187568.pdf
 9. 강원도 동충하초 채집 조사 — 한국균학회지, 1995 — https://www.koreascience.kr/article/JAKO199503040108842.page?lang=ko
 10. 동충하초 자실체 형성 균주 선발 — 한국균학회지, 1999 — https://koreascience.kr/article/JAKO199903040129266.page
+
+태그: 재배, 고가

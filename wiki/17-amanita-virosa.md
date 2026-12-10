@@ -56,3 +56,5 @@
 6. 독버섯 주의 보도자료(2019-07-15) — 농촌진흥청 — https://www.rda.go.kr/board/board.do?mode=view&prgId=day_farmprmninfoEntry&dataNo=100000756761
 7. 버섯 독성 정보 — 농촌진흥청 농업유전자원센터 — https://genebank.rda.go.kr/microbe/toxicityInfo.do
 8. 독버섯 주의 정책뉴스(산림청 인용) — 대한민국 정책브리핑 — https://www.korea.kr/news/policyNewsView.do?newsId=148676425
+
+태그: 닮은꼴, 맹독

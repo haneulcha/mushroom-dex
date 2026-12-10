@@ -53,3 +53,5 @@
 3. Sarcoscypha coccinea — Wikipedia — https://en.wikipedia.org/wiki/Sarcoscypha_coccinea
 4. Sarcoscypha coccinea, Ruby Elfcup — First Nature — https://www.first-nature.com/fungi/sarcoscypha-coccinea.php
 5. 광릉숲 균류 목록 — 국립수목원 — https://kna.forest.go.kr/kfsweb/kfi/kfs/kna/application/listBiology.do?mainCd=410205&mn=UKNA_04_02_07
+
+태그: 포자분출

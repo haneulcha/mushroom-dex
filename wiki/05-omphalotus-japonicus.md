@@ -70,3 +70,5 @@
 10. 화경솔밭버섯 주의 보도자료(국립수목원, 2015-10-14) — 산림청 — https://kna.forest.go.kr/kfsweb/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_1036&mn=UKNA_05_02&nttId=3086291
 11. Lampteromyces japonicus 섬유소 분해 연구 — KoreaScience — https://koreascience.or.kr/article/JAKO200304637439230.page?lang=ko
 12. 국립수목원 웹진(2014.4) — https://www.forest.go.kr/kna/webzine/2014/4/s1.html
+
+태그: 발광, 닮은꼴

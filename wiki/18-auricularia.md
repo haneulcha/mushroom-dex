@@ -54,3 +54,5 @@
 4. 목이 재배 자료 — 국립산림과학원 — https://nifos.forest.go.kr/kfs/images/data/down/imsan/imsan_02_03.pdf
 5. 목이 관련 논문(2010) — KoreaScience — https://koreascience.kr/article/JAKO201020254045433.page
 6. Auricularia auricula-judae — First Nature — https://www.first-nature.com/fungi/auricularia-auricula-judae.php
+
+태그: 재배, 날씨반응

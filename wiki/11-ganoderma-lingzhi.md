@@ -59,3 +59,5 @@
 6. 국내 야생 영지 채집 연구(1996) — KoreaScience — https://koreascience.or.kr/article/JAKO199603040113345.page
 7. 십장생 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0034031
 8. 붉은사슴뿔버섯 중독 증례 초록(PMID 27752639) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:27752639&format=json&resultType=core
+
+태그: 재배, 닮은꼴, 민속·신화, 선반형

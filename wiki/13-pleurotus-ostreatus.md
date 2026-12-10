@@ -52,3 +52,5 @@
 3. 느타리의 선충 살해 기작 논문 초록(PMID 36652525) — Europe PMC — https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:36652525&format=json&resultType=core
 4. 느타리 재배 관련 논문(2008) — KoreaScience — https://koreascience.kr/article/JAKO200814364646680.page?lang=ko
 5. 느타리 병재배 톱밥 대체재료 논문(2010) — KoreaScience — https://koreascience.kr/article/JAKO201007049673102.page?lang=ko
+
+태그: 재배, 닮은꼴, 선반형

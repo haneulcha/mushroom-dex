@@ -71,3 +71,5 @@
 9. 국가생물종목록(국립생물자원관) 'Flammulina' 검색 결과: 팽나무버섯 *Flammulina velutipes* (Curtis) Singer 1951, 실팽나무버섯 *Flammulina filiformis* — https://species.nibr.go.kr/
 10. 팽이버섯 관련 논문 — 한국버섯학회지, 2012 — https://koreascience.kr/article/JAKO201214364645452.pdf
 11. 국내 버섯 산업 동향 논문 — 한국버섯학회지, 2023 — https://koreascience.or.kr/article/JAKO202314563745537.pdf
+
+태그: 재배

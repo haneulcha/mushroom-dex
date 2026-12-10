@@ -17,6 +17,15 @@
 - 16x16에서는 짙은 원기둥 수관, 붉은 줄기, 가지 끝의 굵은 갈색 솔방울 1~2개로 소나무와 구분한다 *(기획 의견)*
 - 팔레트 제안 *(기획 의견)*: 잎 `#2E5A3C`, 잎 기공선 하이라이트 `#8FB0A8`, 수피 `#4A3428`, 속껍질 `#9A4A32`, 덜 익은 잣송이 `#5C4A7A`, 익은 잣송이 `#7A6A58`
 
+### 그림 브리프
+- **수관:** 어릴 때는 바늘잎이 빽빽한 가지가 땅까지 닿는 피라미드형이다 [10]. 자라면 성긴 피라미드형에 둥근 수관이 되고, 가지가 수평으로 퍼지며 땅에 닿기도 한다 [10]. 심어 기른 나무는 높이 9~12m(30~40ft), 폭 4.5~6m(15~20ft)다 [10]. 야생에서는 30m까지 자란다 [9]. 비슷한 *P. cembra*보다 생김새가 성기고 잎이 훨씬 넓게 벌어진다 [11]
+- **가지:** 어린 나무는 가지가 위로 비스듬히 오르고, 늙은 나무는 가지가 더 수평이다 [4]
+- **줄기·껍질:** 수피는 회갈색이고 매끈하다가, 큰 나무에서는 회흑색이 되어 비늘처럼 벗겨진다 [9]. 회갈색 껍질이 떨어지면 적갈색 속껍질이 드러난다 [10]. 새 가지는 짧은 적갈색 털로 덮인다 [11]
+- **계절 색:** 봄 새 가지가 적갈색 털에 덮인다 [11]. 5월에 꽃이 피고 [9] 수꽃은 노란색, 암꽃은 연한 홍자색이다 [2] / 여름 잎은 바깥 면이 짙은 녹색, 안쪽 두 면이 흰빛 도는 녹색이라 [9] 전체가 청록색으로 보인다 [10] / 가을 솔방울이 이른 가을에 회갈색으로 익는다 [4] / 겨울 상록이고 잎은 3년째까지 붙어 있다 [11]
+- **꽃·열매:** 솔방울은 새 가지 끝 가까이에 1~5개씩 모여 달리고, 어린 솔방울은 녹색이다 [9]. 길이 9~11cm, 폭 5~6cm이고 [9](위 크기 [2][3]와 엇갈린다 **(확인 필요)**), 밑이 넓고 끝으로 갈수록 좁아진다 [11]. 실편은 윗부분이 녹색, 아랫부분이 갈색이다 [9]
+- **멀리서 알아보는 특징:** 땅까지 내려오는 가지 [10], 전체적으로 청록색인 잎 [10], 가지 끝에 모여 달리는 큰 솔방울 [9]
+- 원문 색 표현: "gray-brown, smooth, on larger trees turning gray-black" (수피) [9], "red-brown" (새 가지) [9], "dark green on outer face, two inner faces whitish green" (잎) [9], "green on upper half, brown on lower half" (실편) [9], "blue-green", "glossy green above and blue-white below" (잎) [10], "reddish-brown inner bark" [10], "dark glossy green, with white stomatal lines" (잎) [11], "short, reddish-brown wool" (새 가지) [11], "green or purple when immature, ripening grey-brown" (솔방울) [4]
+
 ## 3. 분포와 서식지
 - 국내에서는 경기·강원·충북·전북·전남·경북·경남에 분포한다 [2]. 일본 혼슈, 중국 동북부, 극동러시아에도 자란다 [2]
 - 고산지대와 한랭한 기후를 좋아한다 [3]. 가장 많이 자라는 곳은 압록강 유역이다 [3]
@@ -61,3 +70,6 @@
 6. 한국의 잣나무 털녹병 현황(1975) — 한국산림과학회지 28(1) — https://koreascience.kr/article/JAKO197515964236350.page?lang=ko
 7. 잣나무털녹병 발생에 영향하는 임지환경요인(1987) — 한국식물병리학회지 3(4) — https://koreascience.or.kr/article/JAKO198730710160687.page?lang=ko
 8. 잣뽕나무버섯과 곤봉뽕나무버섯의 생태학적 및 생리학적 특성(2018) — 한국균학회지 46(3) — https://koreascience.kr/article/JAKO201831960581676.page?lang=ko
+9. Pinus koraiensis — The Gymnosperm Database — https://www.conifers.org/pi/Pinus_koraiensis.php
+10. Pinus koraiensis (Korean Pine) — North Carolina Extension Gardener Plant Toolbox(NC State University) — https://plants.ces.ncsu.edu/plants/pinus-koraiensis/
+11. Pinus koraiensis — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/pinus/pinus-koraiensis/

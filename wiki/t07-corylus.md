@@ -19,6 +19,15 @@
 - 16x16에서는 낮은 덤불 실루엣, 봄의 노란 늘어진 수꽃 2~3줄, 가을의 갈색 열매와 초록 총포로 계절을 보여준다 *(기획 의견)*
 - 팔레트 제안 *(기획 의견)*: 잎 `#5E8C3A`, 수피 `#7A6E62`, 수꽃차례 `#D9C24A`, 암꽃 `#D8243A`, 총포 `#8AA048`, 익은 열매 `#8A5A2E`
 
+### 그림 브리프
+- **수관:** 줄기가 여럿 올라오는 관목이고 높이 7m까지, 드물게 작은 교목이 된다 [10][11]. 폭과 수관 밀도는 **(확인 필요)**
+- **가지:** 여러 줄기로 자란다 [10]. 가지 각도는 **(확인 필요)**. 어린 가지에는 갈색 털이 빽빽하다 [10]
+- **줄기·껍질:** 수피는 회색이고 나이 들면 거칠어진다 [10]. 줄기 굵기는 20cm까지다 [4]
+- **계절 색:** 봄 연노랑 수꽃차례가 2~5개씩 모여 늘어지고, 암꽃은 선홍색이다 [4][11]. 개화 시기는 3월 [2]과 자생지 5~7월 [10]이 엇갈린다 **(확인 필요)** / 여름 잎 색 **(확인 필요)**. 열매가 2~6개씩 모여 달린다 [10] / 가을 열매가 갈색으로 익는다 [2]. 단풍 색 **(확인 필요)** / 겨울 잎이 진다 [2]. 수꽃차례는 지난해에 미리 생긴다 [2]
+- **꽃·열매:** 수꽃차례는 가늘고 늘어지며 길이 약 4cm다 [11]. 견과는 2~6개씩 모여 달리고 폭 15mm까지다 [10]. 종 모양 총포는 열매보다 조금 길 뿐이고, 벌어져 열매 윗부분이 보인다 [10]. 결실 시기는 9월 중순~10월 중순 [2]과 자생지 7~8월 [10]이 엇갈린다 **(확인 필요)**
+- **멀리서 알아보는 특징:** 잎 끝이 거의 일자로 잘린 듯한 모양으로 알아볼 수 있다 [10]. 다만 잎 모양은 변이가 크다 [10][11]
+- 원문 색 표현: "Bark grey" [10], "brownish pubescence" (어린 가지) [10], "pale yellow" (수꽃차례) [4], "yellow" (수꽃차례) [11], "bright red" (암꽃) [4], "Bark gray" [11]
+
 ## 3. 분포와 서식지
 - 시베리아, 극동러시아, 중국, 일본, 몽골에 분포하고 국내에서는 전역에 자란다 [2]. 강원 등 북부에는 드물다 [2]
 - 산기슭 양지에 나며, 특히 불탄 곳에 많이 자란다 [2]
@@ -61,3 +70,5 @@
 7. Sarcoscypha coccinea, Ruby Elfcup — First Nature — https://www.first-nature.com/fungi/sarcoscypha-coccinea.php
 8. [이종민의 나무 오디세이] '혹부리 영감' 부자 되게 한 개암나무(2022) — 매일신문 — https://www.imaeil.com/page/view/2022090117125854296
 9. 우리말샘 '개암' — 국립국어원 — https://opendict.korean.go.kr/search/searchResult?query=%EA%B0%9C%EC%95%94
+10. Corylus heterophylla — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/corylus/corylus-heterophylla/
+11. Corylus heterophylla — Landscape Plants(Oregon State University) — https://landscapeplants.oregonstate.edu/plants/corylus-heterophylla

@@ -14,6 +14,15 @@
 - **수형·껍질.** 높이 10~15m로 자란다 [4][2]. 껍질은 암갈색 또는 암회색이고 세로로 불규칙하게 갈라진다 [4]
 - 팔레트 제안 *(기획 의견)*: 밤송이(풋) `#9BB04A`, 밤송이(익음) `#8A6A30`, 밤 `#6B3A1E`, 꽃차례 `#EDE6C2`, 껍질 `#4A3F38`
 
+### 그림 브리프
+- **수관:** 작은~중간 크기의 넓고 낮게 가지를 치는 낙엽수로, 수관은 성기고 둥글다 [15]. 재배 개체 기준 높이와 폭이 모두 30~40ft(약 9~12m)다 [15]. MoBot의 이 문장은 *C. crenata* 페이지인데 주어가 "Chinese chestnut"로 적혀 있어 오기로 보인다 [15]. Bean의 서술(Trees and Shrubs Online)은 흔히 30ft(약 9m)도 안 되는 작은 나무라고 쓰고, 자생지에서 하층의 작은 나무로 자라는 사진을 싣는다 [16]. 이 문서의 10~15m [4][2]보다 낮은 값이라 **(확인 필요)**
+- **가지:** 낮은 곳에서부터 가지를 친다 [15]. 가지 각도는 **(확인 필요)**
+- **줄기·껍질:** 영어 자료에서 껍질 색과 질감을 찾지 못했다 **(확인 필요)**
+- **계절 색:** 봄 새잎 색은 **(확인 필요)** / 여름 잎은 짙은 녹색이고 뒷면에 털이 있다 [15]. 잎 뒷면은 촘촘한 회색 솜털로 덮인다 [16] / 가을 노랑과 청동색의 여러 색조로 물든다 [15] / 겨울 낙엽수다 [15]. 겨울 가지 모습은 **(확인 필요)**
+- **꽃·열매:** 꽃이삭은 7~20cm로 위로 서고, 수꽃이 위쪽, 암꽃이 아래쪽에 달린다 [2][15]. 크림빛 노란 흰색이고 향이 있으며, 짧은 기간이지만 꽤 눈에 띈다 [15]. 개화를 MoBot은 5~6월(미국 세인트루이스 기준)로 적어 [15] 이 문서의 6~7월 [4]과 다르다 **(확인 필요)**. 밤송이는 지름 2~3인치(약 5~7.5cm)이고 익으면 노랗게 변해 벌어진다 [15]. 송이 하나에 밤이 보통 2~3개라는 자료 [15]와 3~7개라는 자료 [2]가 있어, 이 문서의 1~3개 [4]와 엇갈린다 **(확인 필요)**
+- **멀리서 알아보는 특징:** 한눈에 알아보는 특징을 명시한 영어 자료는 찾지 못했다 **(확인 필요)**. MoBot이 눈에 띈다고 쓴 것은 늦봄의 크림빛 꽃이삭이다 [15]
+- 원문 색 표현: "dark green leaves" [15], "Leaves turn varying shades of yellow and bronze in fall" [15], "creamy yellowish-white flowers" [15], "the burs turn yellow and split open" [15], "close grey down" (잎 뒷면) [16], "3–7 brownish nuts" [2]
+
 ## 3. 분포와 서식지
 - 한국과 일본이 원산지다 [4][2]
 - 한반도 전역에 분포하고, 일본 열도와 만주에도 분포한다 [4]
@@ -73,3 +82,5 @@
 12. Chestnut blight(Cryphonectria parasitica) — Wikipedia — https://en.wikipedia.org/wiki/Cryphonectria_parasitica
 13. 밤나무 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0021644
 14. 밤 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0021643
+15. Castanea crenata (Japanese chestnut) — Missouri Botanical Garden Plant Finder — https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=280773
+16. Castanea crenata — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/castanea/castanea-crenata/

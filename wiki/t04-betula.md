@@ -15,6 +15,16 @@
 - 팔레트 제안 *(기획 의견)*: 껍질 `#F2F0E8`, 껍질 가로 줄무늬 `#2E2B28`, 여름 잎 `#7FA84A`, 가을 잎 `#E0B33A`, 열매 이삭 `#8A6E4A`
 - 스프라이트 *(기획 의견)*: 숲 타일 중 유일한 흰 줄기다. 검은 가로 줄무늬 2~3개만 찍어도 바로 읽힌다
 
+### 그림 브리프
+사실마다 어느 분류군 이야기인지 앞에 적었다. 한국 자작나무에 가장 가까운 자료는 *B. platyphylla*(동아시아 개체군) 자료다
+- **수관:** *B. platyphylla*는 재배 개체 기준 높이 30~40ft(약 9~12m), 드물게 70ft까지 자라고 수형은 피라미드형이다 [13]. 폭은 15~25ft(약 4.5~7.5m)로 높이보다 훨씬 좁다 [13]. Kew에 처음 심은 일본산 *B. platyphylla*는 좁은 피라미드형이었다 [14]. *B. pendula* subsp. *mandshurica*(재배 개체)는 가는 나무이고, 높이 40~50ft(약 12~15m), 폭 15~25ft다 [15]
+- **가지:** *B. platyphylla*는 가늘게 퍼지는 가지와 살짝 늘어진 잔가지를 가진다 [13]. 동아시아 개체군은 가지가 늘어지지 않는다는 서술도 있다 [14]. 유럽 *B. pendula*는 잔가지가 자주 늘어진다 [6]. 한국 자작나무의 처짐 정도는 자료마다 달라 **(확인 필요)**
+- **줄기·껍질:** *B. platyphylla* 동아시아 개체군은 회백색 껍질이 판처럼 벗겨진다 [14]. 흰 껍질이 땅 높이까지 이어지고, *B. pendula*처럼 밑동이 코르크질 회갈색 껍질로 갈라지지 않는다 [14]. 설악산에서 채집한 한국 표본은 흰색~회색 껍질이 벗겨진다 [14]. *B. pendula* subsp. *mandshurica*는 어릴 때부터 흰 껍질이 나타나지만 벗겨지지 않는다고 적혀 있어 [15], 벗겨진다는 서술 [3][14]과 다르다 **(확인 필요)**. 유럽 *B. pendula*는 껍질이 처음엔 금갈색이다가 흰색이 되고, 늙으면 두껍고 검고 거칠어진다 [6]
+- **계절 색:** 봄 *B. platyphylla*는 봄에 아주 일찍 잎이 나와, 다른 나무가 아직 헐벗었을 때 새잎을 보여 준다 [14]. 수꽃 이삭은 황갈색, 암꽃 이삭은 녹색이다 [13] / 여름 *B. platyphylla* 잎은 노란빛 녹색이다 [13]. *B. pendula* subsp. *mandshurica* 잎은 윤나는 녹색이다 [15] / 가을 *B. platyphylla*는 단풍이 좋다는 자료 [14]와 대체로 밋밋하다는 자료 [13]가 엇갈린다 **(확인 필요)**. *B. pendula* subsp. *mandshurica*는 녹황색으로 물든다 [15]. 유럽 *B. pendula*는 노랗고 갈색으로 물든 뒤 떨어진다 [6] / 겨울 낙엽수라 잎이 없다 [15]. MoBot은 *B. platyphylla*를 겨울 볼거리가 있는 나무로 분류한다 [13]. 유럽 *B. pendula*는 덜 자란 수꽃 이삭이 겨울에도 달려 있다 [6]
+- **꽃·열매:** *B. platyphylla* 수꽃 이삭은 아래로 처지고 길이 3인치(약 7.5cm)까지, 암꽃 이삭은 더 작고 위로 선다 [13]. 암꽃 뒤에 아래로 처지는 솔방울 모양 열매가 달려 늦여름에 익는다 [13]. 동아시아 개체군의 열매 이삭은 2~5cm이고 서거나 늘어진다 [14]
+- **멀리서 알아보는 특징:** *B. platyphylla*는 멀리서 보면 줄기가 *B. pendula*보다 눈에 띄게 희다 [14]. 흰 껍질이 땅까지 이어지는 것이 가장 큰 구별점으로 꼽힌다 [14]
+- 원문 색 표현: "white bark" [13], "yellowish-green leaves" [13], "Fall color is usually undistinguished" [13], "yellowish-brown male flowers" [13], "greenish female flowers" [13], "greyish-white bark, exfoliating in sheets" [14], "Twigs brown" [14], "white to grey exfoliating bark" (한국 표본) [14], "conspicuously whiter" [14], "the leaves also colour well in autumn" [14], "smooth, white bark" [15], "Glossy green leaves" [15], "Greenish-yellow fall color" [15], "Warty and brown" (가지) [15], "golden-brown at first" [6], "irregular, dark, and rugged" [6], "turn yellow and brown in autumn" [6]
+
 ## 3. 분포와 서식지
 - **자생지:** 금강산 이북의 해발 200~2,100m에서 자라고, 중심 분포 고도는 800m다 [3]. 산비탈 아래쪽 양지에서 무리를 이룬다 [3]
 - **남한:** 공원수, 가로수, 조림수로 쓰이며 중부 지방 이남에서 주로 심는다 [4]. 남한의 자작나무 숲이 대부분 심은 숲인지, 자생 개체군이 있는지는 **(확인 필요)**
@@ -76,3 +86,6 @@
 10. Chaga mushroom — Wikipedia — https://en.wikipedia.org/wiki/Chaga_mushroom
 11. Fomitopsis betulina — Wikipedia — https://en.wikipedia.org/wiki/Fomitopsis_betulina
 12. 표고 재배 자료 — 산림청 — https://www.forest.go.kr/kfs/images/data/down/imsan/imsan_02_01.pdf
+13. Betula platyphylla (Japanese white birch) — Missouri Botanical Garden Plant Finder — https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=242298
+14. Betula platyphylla — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/betula/betula-platyphylla/
+15. Betula pendula subsp. mandshurica (Asian White Birch) — North Carolina Extension Gardener Plant Toolbox — https://plants.ces.ncsu.edu/plants/betula-pendula-subsp-mandshurica/

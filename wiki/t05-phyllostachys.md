@@ -20,6 +20,16 @@
 - 16x16에서는 세로 줄기 2~3개, 일정 간격의 밝은 마디 픽셀, 끝에 몰린 가는 잎으로 그린다 *(기획 의견)*
 - 팔레트 제안 *(기획 의견)*: 줄기 `#6E9A3A`, 줄기 그림자 `#3F5E22`, 마디 `#C9D27A`, 잎 `#4F8A3C`, 오죽 변이 줄기 `#2A2620`, 죽순 껍질 `#7A5A3A`
 
+### 그림 브리프
+> 종 표기: [6][10][12]는 *P. bambusoides*, [11]은 같은 왕대를 *P. reticulata*로 싣는다(이명 *P. bambusoides*). [10]은 뉴질랜드, [11]은 영국에서 심어 기른 대나무 기록이다. [13]은 대나무 일반 이야기다.
+- **수관:** 왕대는 땅속줄기가 넓게 뻗으며 빽빽한 덤불숲을 이룬다 [10]. 줄기는 높이 약 20m, 지름 10cm까지 자란다 [6]. 뉴질랜드 기록은 10~12m [10], 재배 기록은 높이·폭 8m다 [12]. 영국에서는 3~5.5m(10~18ft)에 그친다 [11]
+- **가지:** 가지가 빽빽하고, 주가지가 약 45의 각도로 난다 [10]. 원문에 단위 기호가 빠져 있다 **(확인 필요)**. 가지는 길다 [11]
+- **줄기·껍질:** 줄기는 매우 곧고 마디 사이가 길다 [6]. 끝 쪽에서 살짝 휜다 [10]. 마디 고리는 '두 줄이 뚜렷하다' [6]와 '도드라진 능선 하나' [10]가 엇갈린다 **(확인 필요)**. 죽순 껍질(줄기 껍질)은 어릴 때 분홍빛이고 짙은 자주색 얼룩이 뚜렷하다 [11]. 다른 기록은 연한 갈황색이나 녹갈색 바탕에 짙은 갈색 얼룩으로 적는다 [10]
+- **계절 색:** 봄 새잎이 나며 묵은 잎을 밀어내 떨어뜨린다(대나무 일반) [13]. 새 줄기는 늦봄에 올라온다 [6] / 여름 잎은 짙은 녹색 [6] 또는 윗면이 밝은 녹색이고 뒷면은 분백색이다 [11] / 가을 **(확인 필요)** / 겨울 상록이라 잎이 남는다 [12]. 줄기는 녹색에서 나중에 노란색이 된다(원문에 계절 언급은 없다) [10]
+- **꽃·열매:** 꽃은 드물고(약 120년 간격) [6], 꽃 이삭의 껍질(glume)은 자줏빛이다 [10]. 멀리서 보이는지는 **(확인 필요)**
+- **멀리서 알아보는 특징:** 비슷한 *P. viridiglaucescens*와는 얼룩진 껍질(원문 표현은 leaf-sheaths), 더 큰 잎, 더 긴 가지로 구분한다 [11]
+- 원문 색 표현: "dark green" (줄기·잎) [6], "green, later yellow" (줄기) [10], "deep green" (줄기) [11], "pinkish when young, conspicuously mottled with deep purple" (죽순 껍질) [11], "light brownish yellow or greenish brown, mottled dark brownish" (죽순 껍질) [10], "bright green above, glaucous beneath" (잎) [11], "± purple" (glume) [10]
+
 ## 3. 분포와 서식지
 - 왕대는 중국 원산으로 우리나라에서 널리 심는다 [1]. 국립수목원은 왕대를 남부에 심는 나무로 적는다 [3]
 - 솜대는 해안선을 따라 강원 남부와 충남 이남에서 자라고, 인가 부근에 난다 [4]
@@ -66,3 +76,7 @@
 7. Bamboo — Wikipedia — https://en.wikipedia.org/wiki/Bamboo
 8. Phyllostachys — Wikipedia — https://en.wikipedia.org/wiki/Phyllostachys
 9. 흰망태버섯 자실체의 메탄올 및 열수추출물의 항산화 및 항염증 활성 — 한국버섯학회지 11(4):269-277, 2013 — https://koreascience.kr/article/JAKO201307954512502.pdf
+10. Phyllostachys bambusoides — Flora of New Zealand Vol. V Gramineae(Landcare Research) — https://floraseries.landcareresearch.co.nz/taxa/1c4dd88e-1417-478c-b232-2930b9147fe3
+11. Phyllostachys reticulata — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/phyllostachys/phyllostachys-reticulata/
+12. Phyllostachys bambusoides — Plants For A Future — https://pfaf.org/user/Plant.aspx?LatinName=Phyllostachys+bambusoides
+13. About Bamboo Leaves — Lewis Bamboo — https://lewisbamboo.com/pages/bamboo-leaves

@@ -16,6 +16,15 @@
 - 팔레트 제안 *(기획 의견)*: 줄기 윗부분 `#B5562F`, 줄기 밑동 `#4E3F33`, 솔잎 `#2F5D3A`, 솔잎 밝은 부분 `#4E7F4A`, 솔방울 `#8A6A3E`
 - 스프라이트 *(기획 의견)*: 줄기 위쪽 2~3px만 붉게 칠하면 곰솔(검은 줄기)과 한눈에 갈린다. 반송은 "키 작은 부채형" 변형 타일로 쓴다
 
+### 그림 브리프
+- **수관:** 수관은 성기고 불규칙하거나 우산 모양이다 [4]. 재배 개체 기준으로 높이와 폭이 모두 40~60ft(약 12~18m)라, 폭이 높이만큼 넓다 [19]. 둥글고 옆으로 퍼진 수관은 나이가 들면 더 납작해진다 [19]. 개체 하나의 예로, 정이품송은 높이 15m에 수관 폭이 19.9m다 [4]
+- **가지:** 넓게 퍼지며 휘어진 가지에 바늘잎이 깃털 다발처럼 달린다 [19]. 아래쪽 가지는 탁 트인 곳에서도 일찍 떨어진다 [4]
+- **줄기·껍질:** 줄기는 곧은 것부터 뒤틀린 것까지 있고, 해안에서 특히 뒤틀린다 [4]. 재배 개체는 줄기가 자주 굽거나 비틀리고, 기울거나 여러 줄기로 자라기도 한다 [19]. 껍질은 주황~주홍빛이고 판 모양으로 벗겨진다 [19]. 늙은 나무 껍질은 적갈색의 큰 판이 된다 [4]. 밑동은 자라면서 갈라진 회색이 된다 [19]. 이 문서는 밑동을 검다고 적었는데 [2], NCSU는 회색으로 적어 표현이 다르다 **(확인 필요)**
+- **계절 색:** 봄 새 가지는 청백색이고 [20], 가는 가지는 흰 가루로 덮인다 [3]. 수꽃은 연한 적황색이다 [3] / 여름 바늘잎은 양면 모두 짙은 녹색이다 [20]. 스코틀랜드소나무와 달리 푸른 기가 없는 중간 녹색이다 [3] / 가을 상록수다 [19]. 야생 개체의 가을 잎 색을 따로 적은 자료는 **(확인 필요)** / 겨울 상록이라 잎이 달려 있다 [19]. 영어 위키백과는 관상수로 퍼진 이 소나무가 겨울에 누르스름해진다고 쓴다 [3]. 재배 품종 이야기인지 야생 개체에도 해당하는지는 **(확인 필요)**
+- **꽃·열매:** 수꽃 구과는 작은 타원형이고 연노랑 또는 황갈색이며, 가지 끝에 달린다 [4]. 암꽃은 연한 적자색이다 [3]. 솔방울은 원뿔꼴 달걀 모양으로 길이 4~7cm, 황갈색~금갈색이며, 가지 마디에 2~5개씩 돌려 달린다 [4]
+- **멀리서 알아보는 특징:** 판으로 벗겨지는 주황~주홍빛 껍질과 넓게 퍼진 휜 가지 [19]. 붉은 줄기는 스코틀랜드소나무와 같지만, 잎이 회색이 아니라 녹색이고 새 가지가 분칠한 듯 희다 [20]
+- 원문 색 표현: "orange to orangish-red bark" [19], "fissured gray at the base" [19], "bright to dark green" (바늘잎) [19], "Bark red-brown" [4], "pale yellow or yellow-brown" (수꽃 구과) [4], "tan to golden brown" (솔방울) [4], "bark of trunk reddish, scaling" [20], "young shoots blue-white" [20], "dark green on both surfaces" [20], "whitish powder" [3], "light reddish yellow" (수꽃) [3], "light reddish purple" (암꽃) [3], "mid-green" [3], "yellowish" (겨울) [3]
+
 ## 3. 분포와 서식지
 - 한국, 일본, 중국 동북부, 러시아 연해주 남부에 분포한다 [3]
 - 한국 전국 산야에서 흔히 자라며, 단일 수종으로 한국 최대 면적을 차지한다 [2]. 2016년 기사 기준으로 우리나라 전체 산림의 23%가 소나무다 [6]
@@ -83,3 +92,5 @@
 16. 복령 재배 자료 — 산림청 — https://www.forest.go.kr/kfs/images/data/down/imsan/imsan_02_04.pdf
 17. Wolfiporia cocos — Wikipedia — https://en.wikipedia.org/wiki/Wolfiporia_cocos
 18. 복령 — 한국민족문화대백과사전 — https://encykorea.aks.ac.kr/Article/E0023662
+19. Pinus densiflora (Japanese Red Pine) — North Carolina Extension Gardener Plant Toolbox — https://plants.ces.ncsu.edu/plants/pinus-densiflora/
+20. Pinus densiflora — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/pinus/pinus-densiflora/

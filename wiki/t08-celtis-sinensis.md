@@ -18,6 +18,15 @@
 - 16x16에서는 짧은 굵은 줄기 위에 화면 폭을 넘칠 만큼 넓은 반원 수관, 가을에는 수관 속 주황 점 몇 개로 그린다. 마을 입구의 단독 노거수로 두면 다른 나무와 겹치지 않는다 *(기획 의견)*
 - 팔레트 제안 *(기획 의견)*: 잎 `#4E7A34`, 잎 그림자 `#2F4E22`, 수피 `#4A4038`, 열매 `#E08A2A`, 단풍 `#C9A440`
 
+### 그림 브리프
+- **수관:** 둥글고 넓게 퍼지는 수관이다 [8]. 미국 재배 기록은 다 자라면 높이와 폭이 모두 12~15m(40~50ft)다 [8]. 다른 재배 기록은 높이·폭 10m다 [10]. 여름이 서늘한 영국 큐 식물원의 한 그루는 높이 3m, 폭 약 5.5m다 [9]. 더운 곳에서는 짙은 잎으로 넓은 그늘을 만드는 수관을 이룬다 [9]
+- **가지:** 잔가지는 회색이고 지그재그로 꺾인다 [8]. 가지 각도는 **(확인 필요)**
+- **줄기·껍질:** 다 자란 나무의 수피는 매끈한 회색~회갈색이다 [8]. [9]도 성목 수피를 회색으로 적는다. 국립수목원의 흑갈색 [2]과는 엇갈린다 **(확인 필요)**
+- **계절 색:** 봄 눈에 잘 띄지 않는 녹색 꽃이 잎겨드랑이에 핀다 [8] / 여름 잎은 짙은 녹색에 윤이 난다 [8] / 가을 잎이 노랗게 물든다 [8][9]. 열매는 녹색에서 주황색이 되고 마지막에 적갈색이 된다 [8] / 겨울 잎이 진다 [2]. [8]은 반상록으로도 분류해 **(확인 필요)**
+- **꽃·열매:** 열매는 둥근 핵과이고 지름 0.5~0.8cm이며, 녹색에서 빨강, 검정으로 변한다 [9]. 열매자루는 잎자루와 길이가 비슷하다 [8]
+- **멀리서 알아보는 특징:** 둥글고 넓게 퍼지는 수관 [8], 짙은 잎이 만드는 넓은 그늘 [9]
+- 원문 색 표현: "smooth gray to gray-brown" (수피) [8], "Gray stems" [8], "greenish" (꽃) [8], "dark green glossy" (잎) [8], "yellow" (단풍) [8], "yellow autumn colour" [9], "Immature fruits are green, but mature to orange before finally turning reddish-brown" [8], "green to red to black" (열매) [9], "bark grey" [9], "very dark leaves" [9]
+
 ## 3. 분포와 서식지
 - 국내 분포는 출처마다 다르다 **(확인 필요)**
   - 국립수목원: 경기·강원을 제외한 대부분 지역에 산발적으로 분포하고, 주로 경상도와 전라도의 해발 50~1,100m에 분포한다 [2]
@@ -62,3 +71,6 @@
 5. Celtis sinensis — Wikipedia — https://en.wikipedia.org/wiki/Celtis_sinensis
 6. 팽나무버섯 — 위키백과(한국어) — https://ko.wikipedia.org/wiki/%ED%8C%BD%EC%9D%B4%EB%B2%84%EC%84%AF
 7. Flammulina filiformis — Wikipedia — https://en.wikipedia.org/wiki/Flammulina_filiformis
+8. Celtis sinensis (Chinese Hackberry) — North Carolina Extension Gardener Plant Toolbox(NC State University) — https://plants.ces.ncsu.edu/plants/celtis-sinensis/
+9. Celtis sinensis — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/celtis/celtis-sinensis/
+10. Celtis sinensis — Plants For A Future — https://pfaf.org/user/Plant.aspx?LatinName=Celtis+sinensis

@@ -25,6 +25,16 @@
 - 팔레트 제안 *(기획 의견)*: 상수리 껍질 `#4A4540`, 굴참 코르크 `#8C7A66`, 여름 잎 `#4F7A3A`, 가을 갈색 잎 `#9A6B3A`, 도토리 `#7A5230`
 - 스프라이트 *(기획 의견)*: 기본 타일은 상수리나무 하나로 그리고, 도토리 아이콘과 잎 크기로 변종(떡갈=큰 잎, 졸참=작은 잎, 굴참=두꺼운 코르크 줄기)을 만든다
 
+### 그림 브리프
+아래는 **상수리나무** 이야기다. 굴참나무 한 줄 말고는 다른 참나무의 그림 정보를 이번에 찾지 못했다 **(확인 필요)**
+- **수관:** 어릴 때는 피라미드형이고, 나이가 들면 타원형~넓은 둥근형이 된다 [24]. 수관은 넓게 퍼진 둥근 모양이다 [23]. 재배 개체 기준 높이는 40~60ft(약 12~18m)다 [23][24]. 폭은 MoBot이 40~60ft [23], NCSU가 30~50ft(약 9~15m) [24]로 적어 차이가 있다 **(확인 필요)**
+- **가지:** 굵은 가지가 넓게 퍼지는 큰 나무가 될 수 있다 [25]. 가지 각도와 가지가 시작하는 높이는 **(확인 필요)**
+- **줄기·껍질:** 껍질은 회색~검은색이고 나이가 들면 코르크질 능선이 생긴다 [23]. 회갈색으로 나이가 들수록 깊게 골진다는 자료 [25], 짙은 회색으로 깊게 갈라진다는 자료도 있다 [3]. 굴참나무는 껍질이 코르크질이라는 점이 상수리나무와 다르다 [25]
+- **계절 색:** 봄 새잎은 때로 붉은 기를 띤다 [25]. 노란빛 녹색의 작은 수꽃·암꽃 이삭이 잎과 함께 나온다 [24] / 여름 잎 윗면은 윤나는 짙은 녹색이고 뒷면은 더 연하다 [25] / 가을 단풍은 노랑~구릿빛 갈색이다 [24]. MoBot은 보기 좋은 금갈색부터 밋밋한 연갈색까지 다양하다고 쓴다 [23]. 잎이 물드는 동안 녹색과 노랑이 얼룩덜룩 섞이기도 한다 [25] / 겨울 마른 잎이 겨울 내내 붙어 있는 경우가 많다 [24]. 녹슨 갈색이 된 잎이 봄까지 남는다 [25]. 이 문서는 두 달쯤 붙어 있다고 적어 [10] 기간이 다르다 **(확인 필요)**
+- **꽃·열매:** 수꽃 이삭이 많이 달리면 꽤 장식적으로 보인다 [25]. 개화는 NCSU가 5월 [24], MoBot이 3~4월(미국 세인트루이스 재배 기준) [23]로 적어, 이 문서의 4~5월 [10]·5월 [5]과 어긋나는 자료가 있다 **(확인 필요)**. 도토리는 타원형으로 길이 약 1인치(약 2.5cm)다 [23][24]. 깍정이 비늘은 길고 뒤로 젖혀져, 새 둥지 속 잔가지처럼 보인다 [24]. 깍정이가 도토리의 2/3쯤을 덮는다는 자료 [23][24]와 절반쯤 덮는다는 자료 [25]가 있다 **(확인 필요)**. 도토리는 아래 절반이 주황색이고 끝으로 갈수록 녹갈색이 된다 [3]
+- **멀리서 알아보는 특징:** NCSU의 빠른 식별 힌트는 골과 코르크질 능선이 있는 회색~검은 껍질, 윤나는 짙은 녹색의 피침형 잎, 새 둥지 같은 깍정이다 [24]
+- 원문 색 표현: "Gray to black bark" [23], "attractive golden brown to undistinguished pale brown" [23], "yellowish-green" (꽃) [23], "gray to black bark with furrows and corky ridges" [24], "yellowish-green small male and female catkins" [24], "glossy, dark green" [24], "yellow to copper brown" [24], "Bark grey-brown, deeply ridged with age" [25], "glossy dark green above, paler beneath" [25], "new leaves sometimes tinged with red" [25], "green-yellow mottled aspect" [25], "rusty brown colour in autumn" [25], "dark gray and deeply furrowed" [3], "orange basal half grading to a green-brown tip" [3]
+
 ## 3. 분포와 서식지
 - **상수리나무:** 평안도와 함경남도 이남에서 자란다 [5]. 햇빛을 좋아하는 양수이고 건조한 땅에서도 잘 자란다 [5]. 한국·중국·일본 등 동아시아가 원산지다 [10]
 - **신갈나무:** 한국 전국 산지에서 자란다 [8]
@@ -104,3 +114,6 @@
 20. Grifola frondosa — Wikipedia — https://en.wikipedia.org/wiki/Grifola_frondosa
 21. 참나무시들음병 — 위키백과(한국어) — https://ko.wikipedia.org/wiki/%EC%B0%B8%EB%82%98%EB%AC%B4%EC%8B%9C%EB%93%A4%EC%9D%8C%EB%B3%91
 22. 산림 병해충 발생 및 방제 현황(산림청) — e-나라지표 — https://www.index.go.kr/unify/idx-info.do?idxCd=1310
+23. Quercus acutissima (sawtooth oak) — Missouri Botanical Garden Plant Finder — https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderDetails.aspx?taxonid=280732
+24. Quercus acutissima (Sawtooth Oak) — North Carolina Extension Gardener Plant Toolbox — https://plants.ces.ncsu.edu/plants/quercus-acutissima/
+25. Quercus acutissima — Trees and Shrubs Online — https://www.treesandshrubsonline.org/articles/quercus/quercus-acutissima/
